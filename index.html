@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My TXT Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1 id="siteTitle">My TXT Blog</h1>
+    <p id="siteTagline">Posts from my GitHub repository</p>
+  </header>
+
+  <main class="layout">
+
+    <aside class="sidebar">
+      <div class="sidebar-head">
+        <h2>Posts <span id="postCount" class="count">0</span></h2>
+      </div>
+      <ul id="postList" class="post-list"></ul>
+      <p id="status" class="status"></p>
+    </aside>
+
+    <article class="reader">
+      <div class="reader-head">
+        <h2 id="postCaption">Loading…</h2>
+        <p id="postDate" class="post-date"></p>
+      </div>
+      <div id="postContent" class="post-content"></div>
+      <nav class="reader-nav">
+        <button id="prevBtn" class="nav-btn" type="button">← Older</button>
+        <span id="position" class="position"></span>
+        <button id="nextBtn" class="nav-btn" type="button">Newer →</button>
+      </nav>
+    </article>
+
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
