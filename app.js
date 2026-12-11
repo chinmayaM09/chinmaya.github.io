@@ -1,12 +1,19 @@
 /* ============================================================
-   app.js — reads .txt files from <owner>/<repo>/<postsDir>
-   using the GitHub public API. No upload, no manifest, no cache.
+   app.js — Samvedna
+   Reads .txt files from <owner>/<repo>/<postsDir> via GitHub API.
+   No upload, no manifest, no cache.
    ============================================================ */
 
 (function () {
   "use strict";
 
   const cfg = window.BLOG_CONFIG || {};
+
+  const TITLE =
+    (cfg.siteName && cfg.siteName.trim()) || "Samvedna";
+
+  const TAGLINE =
+    (cfg.tagline && cfg.tagline.trim()) || "A journal of thoughts";
 
   const els = {
     title:    document.getElementById("siteTitle"),
@@ -24,7 +31,9 @@
 
   const state = { posts: [], index: -1 };
 
-  /* ---------- config check ---------- */
+  /* ============================================================
+     CONFIG CHECK
+     ============================================================ */
 
   function configProblem() {
     if (!cfg.owner || cfg.owner === "YOUR-GITHUB-USERNAME") {
@@ -41,7 +50,9 @@
     els.status.style.color = isError ? "#c0392b" : "";
   }
 
-  /* ---------- dates ---------- */
+  /* ============================================================
+     DATE HELPERS
+     ============================================================ */
 
   function formatDate(iso) {
     if (!iso) return "";
@@ -58,11 +69,12 @@
     return isNaN(d.getTime()) ? "" : d.toLocaleString();
   }
 
-  /* ---------- GitHub ----------
+  /* ============================================================
+     GITHUB
      For each file we want the FIRST commit date (the upload date).
      GitHub returns commits newest-first, so the last element is
      the oldest = the commit that first added the file.
-  ------------------------------- */
+     ============================================================ */
 
   async function fetchUploadDate(fileName) {
     const { owner, repo, branch, postsDir } = cfg;
@@ -91,7 +103,9 @@
     );
   }
 
-  /* ---------- load ---------- */
+  /* ============================================================
+     LOAD
+     ============================================================ */
 
   async function load() {
     const problem = configProblem();
@@ -104,7 +118,7 @@
     }
 
     const { owner, repo, branch, postsDir } = cfg;
-    setStatus("Loading posts from GitHub…");
+    setStatus("Loading entries…");
 
     try {
       /* 1. List .txt files in posts/ */
@@ -128,7 +142,9 @@
         );
       }
       if (!listRes.ok) {
-        throw new Error(`GitHub API returned ${listRes.status}. Check owner/repo in config.js.`);
+        throw new Error(
+          `GitHub API returned ${listRes.status}. Check owner/repo in config.js.`
+        );
       }
 
       const listing = await listRes.json();
@@ -165,7 +181,7 @@
             content
           };
         } catch (err) {
-          console.warn("[blog] failed:", file.name, err);
+          console.warn("[samvedna] failed:", file.name, err);
           return null;
         }
       }));
@@ -182,23 +198,27 @@
       state.index = posts.length ? posts.length - 1 : -1;
 
       if (posts.length) {
-        setStatus(posts.length + " post" + (posts.length > 1 ? "s" : "") + " loaded.");
+        setStatus(
+          posts.length + " entr" + (posts.length > 1 ? "ies" : "y") + " loaded."
+        );
       } else {
-        setStatus("No posts could be loaded.", true);
+        setStatus("No entries could be loaded.", true);
       }
 
       render();
 
     } catch (err) {
-      console.error("[blog]", err);
+      console.error("[samvedna]", err);
       state.posts = [];
       state.index = -1;
-      setStatus(err.message || "Failed to load posts.", true);
+      setStatus(err.message || "Failed to load entries.", true);
       render();
     }
   }
 
-  /* ---------- render ---------- */
+  /* ============================================================
+     RENDER
+     ============================================================ */
 
   function renderList() {
     els.list.innerHTML = "";
@@ -206,7 +226,7 @@
     if (!state.posts.length) {
       const li = document.createElement("li");
       li.className = "empty";
-      li.textContent = "No posts";
+      li.textContent = "No entries";
       els.list.appendChild(li);
       els.count.textContent = "0";
       return;
@@ -242,7 +262,7 @@
     const post = state.posts[state.index];
 
     if (!post) {
-      els.caption.textContent = "No posts yet";
+      els.caption.textContent = "No entries yet";
       els.date.textContent = "";
       els.content.textContent =
         "Upload a .txt file to the \"" + (cfg.postsDir || "posts") +
@@ -251,7 +271,7 @@
       els.position.textContent = "";
       els.prev.disabled = true;
       els.next.disabled = true;
-      document.title = "My TXT Blog";
+      document.title = TITLE;
       return;
     }
 
@@ -262,7 +282,7 @@
     els.position.textContent = (state.index + 1) + " / " + state.posts.length;
     els.prev.disabled = state.index <= 0;
     els.next.disabled = state.index >= state.posts.length - 1;
-    document.title = post.caption + " · My TXT Blog";
+    document.title = post.caption + " · " + TITLE;
   }
 
   function render() {
@@ -270,24 +290,28 @@
     renderPost();
   }
 
-  /* ---------- navigation ---------- */
+  /* ============================================================
+     NAVIGATION
+     ============================================================ */
 
   function showPost(i) {
     if (i < 0 || i >= state.posts.length) return;
     state.index = i;
     render();
     try {
-      history.replaceState(null, "", "#" + encodeURIComponent(state.posts[i].caption));
+      history.replaceState(
+        null, "", "#" + encodeURIComponent(state.posts[i].caption)
+      );
     } catch (e) { /* ignore on file:// */ }
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
-  /* ---------- wire up ---------- */
+  /* ============================================================
+     WIRE UP
+     ============================================================ */
 
-  if (cfg.owner && cfg.repo) {
-    els.title.textContent = "My TXT Blog";
-    els.tagline.textContent = cfg.owner + "/" + cfg.repo;
-  }
+  els.title.textContent   = TITLE;
+  els.tagline.textContent = TAGLINE;
 
   els.prev.addEventListener("click", () => showPost(state.index - 1));
   els.next.addEventListener("click", () => showPost(state.index + 1));
