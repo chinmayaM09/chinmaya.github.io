@@ -4,7 +4,7 @@ window.BLOG_CONFIG = {
   owner: "chinmayaM09",
 
   // Your repository name — the part after github.com/octocat/
-  repo:  "chinmaya",
+  repo:  "chinmaya.github.io",
 
   branch:   "main",
   postsDir: "posts",
