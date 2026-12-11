@@ -3,21 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My TXT Blog</title>
+  <title>Samvedna</title>
+  <meta name="description" content="Samvedna — a journal of thoughts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header class="site-header">
-    <h1 id="siteTitle">My TXT Blog</h1>
-    <p id="siteTagline">Posts from my GitHub repository</p>
+    <div class="brand-mark" aria-hidden="true"><span></span></div>
+    <h1 id="siteTitle">Samvedna</h1>
+    <p id="siteTagline">A journal of thoughts</p>
   </header>
 
   <main class="layout">
-
     <aside class="sidebar">
       <div class="sidebar-head">
-        <h2>Posts <span id="postCount" class="count">0</span></h2>
+        <h2>Entries <span id="postCount" class="count">0</span></h2>
       </div>
       <ul id="postList" class="post-list"></ul>
       <p id="status" class="status"></p>
@@ -30,13 +34,20 @@
       </div>
       <div id="postContent" class="post-content"></div>
       <nav class="reader-nav">
-        <button id="prevBtn" class="nav-btn" type="button">← Older</button>
+        <button id="prevBtn" class="nav-btn" type="button">
+          <span class="nav-arrow" aria-hidden="true">←</span> Older
+        </button>
         <span id="position" class="position"></span>
-        <button id="nextBtn" class="nav-btn" type="button">Newer →</button>
+        <button id="nextBtn" class="nav-btn" type="button">
+          Newer <span class="nav-arrow" aria-hidden="true">→</span>
+        </button>
       </nav>
     </article>
-
   </main>
+
+  <footer class="site-footer">
+    <span aria-hidden="true">✦</span>
+  </footer>
 
   <script src="config.js"></script>
   <script src="app.js"></script>
