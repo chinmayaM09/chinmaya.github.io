@@ -1,11 +1,14 @@
 window.BLOG_CONFIG = {
 
+  // Your GitHub username — the part after github.com/ in your profile URL
   owner: "chinmayaM09",
-  repo:  "chinmaya.github.io",
+
+  // Your repository name — the part after github.com/octocat/
+  repo:  "chinmaya",
 
   branch:   "main",
   postsDir: "posts",
 
-  siteName: "Samvedna",
+  siteName: "Samwedna",
   tagline:  "A journal of thoughts"
 };
