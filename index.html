@@ -3,25 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Samvedna</title>
-  <meta name="description" content="Samvedna — a journal of thoughts.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&display=swap">
+  <title>My TXT Blog</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <div class="topbar" aria-hidden="true"></div>
+
   <header class="site-header">
-    <div class="brand-mark" aria-hidden="true"><span></span></div>
-    <h1 id="siteTitle">Samvedna</h1>
-    <p id="siteTagline">A journal of thoughts</p>
+    <div class="site-header-inner">
+      <h1 id="siteTitle">My TXT Blog</h1>
+      <p id="siteTagline">Posts from my GitHub repository</p>
+    </div>
   </header>
 
   <main class="layout">
+
     <aside class="sidebar">
       <div class="sidebar-head">
-        <h2>Entries <span id="postCount" class="count">0</span></h2>
+        <h2>Posts <span id="postCount" class="count">0</span></h2>
       </div>
       <ul id="postList" class="post-list"></ul>
       <p id="status" class="status"></p>
@@ -32,22 +32,38 @@
         <h2 id="postCaption">Loading…</h2>
         <p id="postDate" class="post-date"></p>
       </div>
+
+      <!-- The reading area never scrolls: long posts are split
+           into pages that fit this box (see app.js). -->
       <div id="postContent" class="post-content"></div>
-      <nav class="reader-nav">
-        <button id="prevBtn" class="nav-btn" type="button">
-          <span class="nav-arrow" aria-hidden="true">←</span> Older
-        </button>
-        <span id="position" class="position"></span>
-        <button id="nextBtn" class="nav-btn" type="button">
-          Newer <span class="nav-arrow" aria-hidden="true">→</span>
-        </button>
+
+      <!-- Page navigation: move forward/backward WITHIN one post -->
+      <nav class="content-nav" id="contentNav" aria-label="Pages within this post">
+        <span class="nav-label">Reading</span>
+        <button id="contentPrevBtn" class="nav-btn nav-btn--page" type="button" disabled>‹ Prev page</button>
+        <span id="contentPosition" class="position">—</span>
+        <button id="contentNextBtn" class="nav-btn nav-btn--page" type="button" disabled>Next page ›</button>
+      </nav>
+
+      <!-- Post navigation: move to OTHER posts (older / newer) -->
+      <nav class="reader-nav" aria-label="Other posts">
+        <span class="nav-label">Posts</span>
+        <button id="prevBtn" class="nav-btn nav-btn--post" type="button" disabled>← Older post</button>
+        <span id="position" class="position">—</span>
+        <button id="nextBtn" class="nav-btn nav-btn--post" type="button" disabled>Newer post →</button>
       </nav>
     </article>
+
   </main>
 
-  <footer class="site-footer">
-    <span aria-hidden="true">✦</span>
-  </footer>
+  <!-- Advertisement slot: content of posts/advertisement.txt
+       is shown here, beneath the blog. -->
+  <section class="ad-slot" aria-label="Advertisement">
+    <div class="ad-slot-inner" id="adSlot">
+      <span class="ad-label">Advertisement</span>
+      <div class="ad-content" id="adContent"></div>
+    </div>
+  </section>
 
   <script src="config.js"></script>
   <script src="app.js"></script>
