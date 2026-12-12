@@ -1,14 +1,16 @@
+/* ============================================================
+   EDIT THESE TWO LINES, then commit.
+   ============================================================ */
+
 window.BLOG_CONFIG = {
 
-  // Your GitHub username — the part after github.com/ in your profile URL
+  // Your GitHub username  (e.g. "johndoe")
   owner: "chinmayaM09",
 
-  // Your repository name — the part after github.com/octocat/
+  // Your repository name  (e.g. "my-blog")
   repo:  "chinmaya.github.io",
 
+  // Leave these as-is unless you know you need them
   branch:   "main",
-  postsDir: "posts",
-
-  siteName: "Samwedna",
-  tagline:  "A journal of thoughts"
+  postsDir: "posts"
 };
