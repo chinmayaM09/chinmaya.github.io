@@ -140,8 +140,8 @@
 
       if (listRes.status === 404) {
         throw new Error(
-          `Folder "${postsDir}/" not found in ${owner}/${repo} on branch "${branch}". ` +
-          `Make sure the repo is public and the folder exists.`
+          `Folder "${postsDir}/" not found. ` +
+          `Make sure the repository is public and the folder exists.`
         );
       }
       if (listRes.status === 403) {
@@ -150,7 +150,7 @@
         );
       }
       if (!listRes.ok) {
-        throw new Error(`GitHub API returned ${listRes.status}. Check owner/repo in config.js.`);
+        throw new Error(`GitHub API returned ${listRes.status}. Check config.js.`);
       }
 
       const listing = await listRes.json();
@@ -420,7 +420,7 @@
       els.contentPrev.disabled = true;
       els.contentNext.disabled = true;
       els.contentPosition.textContent = "";
-      document.title = "My TXT Blog";
+      document.title = "samwedna";
       return;
     }
 
@@ -430,7 +430,7 @@
     els.position.textContent = (state.index + 1) + " / " + state.posts.length;
     els.prev.disabled = state.index <= 0;
     els.next.disabled = state.index >= state.posts.length - 1;
-    document.title = post.caption + " · My TXT Blog";
+    document.title = post.caption + " · samwedna";
 
     renderContentPage();
   }
@@ -457,8 +457,7 @@
   /* ---------- wire up ---------- */
 
   if (cfg.owner && cfg.repo) {
-    els.title.textContent = "My TXT Blog";
-    els.tagline.textContent = cfg.owner + "/" + cfg.repo;
+    els.title.textContent = "samwedna";
   }
 
   els.prev.addEventListener("click", () => showPost(state.index - 1));
