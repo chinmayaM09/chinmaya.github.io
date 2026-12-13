@@ -10,21 +10,31 @@
        Visitor counter widget (LV = today's visitors)
        Styles are inlined here so the feature works even before
        / without touching style.css. Override freely in style.css.
+
+       The counter is pinned to the bottom-right CORNER (it used to
+       sit at top:50% on the right edge, which dropped it straight
+       over the reading column). A right-edge gutter is reserved on
+       the reading column and the ad slot, so no matter how far the
+       page is scrolled the counter floats in that gutter and never
+       sits on top of the text. It is also click-through
+       (pointer-events: none), so even a visual touch never blocks a
+       button underneath it.
        ========================================================= -->
   <style>
     .lv-widget {
       position: fixed;
       right: 14px;
-      top: 50%;
-      transform: translateY(-50%);
-      background: rgba(20, 20, 28, 0.88);
+      bottom: 14px;
+      top: auto;
+      transform: none;
+      background: rgba(20, 20, 28, 0.9);
       color: #f5f5f5;
-      padding: 10px 14px;
+      padding: 8px 12px;
       border-radius: 8px;
       font-family: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
-      font-size: 14px;
-      line-height: 1.4;
-      letter-spacing: 0.4px;
+      font-size: 13px;
+      line-height: 1.35;
+      letter-spacing: 0.3px;
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
       z-index: 9999;
       user-select: none;
@@ -35,10 +45,25 @@
     .lv-widget .lv-value { color: #ffe27a; font-weight: 700; }
     .lv-widget .lv-sub   { display: block; font-size: 10px; color: #9aa0aa; margin-top: 2px; }
 
-    /* On very small screens, drop it to the bottom-right so it
-       never covers the reading area. */
+    /* Reserve a right-edge gutter on the reading column (this covers
+       the post body AND the in-post / post-to-post nav, since both
+       live inside .reader) and on the ad slot. The counter floats in
+       this gutter, so blog text and ad text can never run under it,
+       at any scroll position or layout width. */
+    .reader,
+    .ad-slot-inner,
+    .ad-content { padding-right: 112px; }
+
+    /* On phones, hide the date sub-line (it stays available in the
+       tooltip) so the counter stays a small pill, and shrink the
+       gutter so the narrow reading column keeps as much width as
+       possible. */
     @media (max-width: 600px) {
-      .lv-widget { right: 8px; top: auto; bottom: 8px; transform: none; }
+      .lv-widget { right: 8px; bottom: 8px; top: auto; transform: none; padding: 6px 10px; font-size: 12px; }
+      .lv-widget .lv-sub { display: none; }
+      .reader,
+      .ad-slot-inner,
+      .ad-content { padding-right: 84px; }
     }
   </style>
 </head>
@@ -268,10 +293,17 @@
     function renderWidget(data) {
       var valueEl = document.getElementById('lvValue');
       var subEl   = document.getElementById('lvSub');
+      var widget  = document.getElementById('lvWidget');
       if (!valueEl || !subEl) return;
       valueEl.textContent = String(data.count);
-      subEl.textContent   = 'visits ' + prettyDate(data.date) +
-                            ' (total ' + data.total + ')';
+      // Keep the visible sub-line short (just the date) so the widget
+      // stays compact and never crowbars into the blog. The full
+      // detail (visits today / running total) goes into the tooltip.
+      subEl.textContent   = prettyDate(data.date);
+      if (widget) {
+        widget.title = prettyDate(data.date) + ' — ' + data.count +
+                       ' visit(s) today · ' + data.total + ' total';
+      }
     }
 
     function updateVisitorWidget() {
