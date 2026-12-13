@@ -5,6 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>samwedna</title>
   <link rel="stylesheet" href="style.css">
+
+  <!-- =========================================================
+       Visitor counter widget (LV = today's visitors)
+       Styles are inlined here so the feature works even before
+       / without touching style.css. Override freely in style.css.
+       ========================================================= -->
+  <style>
+    .lv-widget {
+      position: fixed;
+      right: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(20, 20, 28, 0.88);
+      color: #f5f5f5;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-family: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 14px;
+      line-height: 1.4;
+      letter-spacing: 0.4px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+      z-index: 9999;
+      user-select: none;
+      pointer-events: none;
+      white-space: nowrap;
+    }
+    .lv-widget .lv-label { color: #9bd0ff; font-weight: 600; }
+    .lv-widget .lv-value { color: #ffe27a; font-weight: 700; }
+    .lv-widget .lv-sub   { display: block; font-size: 10px; color: #9aa0aa; margin-top: 2px; }
+
+    /* On very small screens, drop it to the bottom-right so it
+       never covers the reading area. */
+    @media (max-width: 600px) {
+      .lv-widget { right: 8px; top: auto; bottom: 8px; transform: none; }
+    }
+  </style>
 </head>
 <body>
 
@@ -35,7 +71,7 @@
 
       <!-- The reading area never scrolls: long posts are split
            into pages that fit this box (see app.js). -->
-      <div id="postContent" class="post-content"></div>
+      <div id="postContent" class="post-content" data-protect="blog"></div>
 
       <!-- Page navigation: move forward/backward WITHIN one post -->
       <nav class="content-nav" id="contentNav" aria-label="Pages within this post">
@@ -65,7 +101,200 @@
     </div>
   </section>
 
+  <!-- =========================================================
+       Visitor counter widget: shows LV = today's visitors
+       on the side of the website. See the script at the bottom
+       for the localStorage-based daily counting logic.
+       ========================================================= -->
+  <aside class="lv-widget" id="lvWidget" aria-live="polite" aria-label="Today's visitors">
+    <span class="lv-label">LV</span>=<span class="lv-value" id="lvValue">0</span>
+    <span class="lv-sub" id="lvSub">today</span>
+  </aside>
+
   <script src="config.js"></script>
   <script src="app.js"></script>
+
+  <!-- =========================================================
+       Blog content protection + daily visitor counter.
+       Loaded last so #postContent and #lvWidget already exist.
+       ========================================================= -->
+  <script>
+  (function () {
+    "use strict";
+
+    /* ---------------------------------------------------------
+       1) Disable cut / copy / paste on the blog content.
+
+          We block three layers so casual visitors can't grab the
+          text through the obvious paths:
+            a) clipboard events (cut, copy, paste) -> preventDefault
+            b) keyboard shortcuts Ctrl+X / Ctrl+C / Ctrl+V (and
+               Cmd+X/C/V on Mac) when the focus is inside blog
+               content
+            c) the contextmenu (right-click) inside blog content,
+               since that menu exposes Cut/Copy/Paste entries
+
+          Protection is scoped to elements that carry
+          data-protect="blog" plus the .post-content area, so form
+          fields and the ad slot keep working normally.
+       --------------------------------------------------------- */
+    var protectedRoots = [
+      document.getElementById('postContent'),
+      document.querySelector('.reader')
+    ].filter(Boolean);
+
+    function isInsideProtected(target) {
+      if (!target || !target.closest) return false;
+      return target.closest('[data-protect="blog"], .post-content, .reader') !== null;
+    }
+
+    protectedRoots.forEach(function (root) {
+      ['cut', 'copy', 'paste'].forEach(function (eventName) {
+        root.addEventListener(eventName, function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          if (e.clipboardData) { try { e.clipboardData.setData('text/plain', ''); } catch (_) {} }
+          return false;
+        }, true);
+      });
+
+      // Block the right-click menu inside the blog content so the
+      // Cut/Copy/Paste entries are not reachable from there either.
+      root.addEventListener('contextmenu', function (e) {
+        if (isInsideProtected(e.target)) { e.preventDefault(); return false; }
+      }, true);
+
+      // Block Ctrl/Cmd + X / C / V inside the blog content.
+      root.addEventListener('keydown', function (e) {
+        if (!isInsideProtected(e.target)) return;
+        var key = (e.key || '').toLowerCase();
+        var ctrl = e.ctrlKey || e.metaKey;
+        if (ctrl && (key === 'x' || key === 'c' || key === 'v')) {
+          e.preventDefault();
+          e.stopPropagation();
+          return false;
+        }
+      }, true);
+
+      // Also stop drag-start on text inside blog content, which is
+      // another common path to a copy.
+      root.addEventListener('dragstart', function (e) {
+        if (isInsideProtected(e.target)) { e.preventDefault(); return false; }
+      }, true);
+    });
+
+    // Hard-block the document-level clipboard events too, but ONLY
+    // when the current selection is inside blog content. This keeps
+    // copy/paste working elsewhere (e.g. ad slot, future forms).
+    ['cut', 'copy', 'paste'].forEach(function (eventName) {
+      document.addEventListener(eventName, function (e) {
+        var sel = window.getSelection && window.getSelection();
+        var node = sel && sel.anchorNode;
+        if (node && isInsideProtected(node.parentElement || node)) {
+          e.preventDefault();
+          if (e.clipboardData) { try { e.clipboardData.setData('text/plain', ''); } catch (_) {} }
+        }
+      }, true);
+    });
+
+    /* ---------------------------------------------------------
+       2) Daily visitor counter -> shows LV = N on the side.
+
+          This is a static, backend-less blog, so the counter is
+          stored in localStorage per browser. It counts the number
+          of visits made from THIS browser today, and resets at the
+          start of a new calendar day (Asia/Kolkata by default).
+
+          To count UNIQUE VISITORS ACROSS ALL READERS you need a
+          backend (a tiny PHP/Node endpoint or a service such as
+          GoatCounter / Fathom). The shape of the widget will stay
+          the same; only the source of `count` changes.
+       --------------------------------------------------------- */
+    var TZ = 'Asia/Kolkata'; // matches the configured user timezone
+
+    function todayKey() {
+      // YYYY-MM-DD in the configured timezone.
+      var parts = new Intl.DateTimeFormat('en-CA', {
+        timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit'
+      }).formatToParts(new Date());
+      var y = parts.find(function (p) { return p.type === 'year'; }).value;
+      var m = parts.find(function (p) { return p.type === 'month'; }).value;
+      var d = parts.find(function (p) { return p.type === 'day'; }).value;
+      return y + '-' + m + '-' + d;
+    }
+
+    function prettyDate(iso) {
+      // e.g. "13 Dec 2026"
+      var m = ['Jan','Feb','Mar','Apr','May','Jun',
+               'Jul','Aug','Sep','Oct','Nov','Dec'];
+      var p = iso.split('-');
+      return p[2] + ' ' + m[parseInt(p[1], 10) - 1] + ' ' + p[0];
+    }
+
+    function readCounter() {
+      try {
+        var raw = localStorage.getItem('samwedna_lv');
+        if (!raw) return null;
+        return JSON.parse(raw);
+      } catch (_) { return null; }
+    }
+
+    function writeCounter(data) {
+      try { localStorage.setItem('samwedna_lv', JSON.stringify(data)); }
+      catch (_) {}
+    }
+
+    function bumpVisitor() {
+      var today = todayKey();
+      var data = readCounter();
+
+      if (!data) {
+        // First ever visit from this browser.
+        data = { date: today, count: 1, total: 1 };
+      } else if (data.date !== today) {
+        // New day: reset the daily counter, keep the running total.
+        data.date  = today;
+        data.count = 1;
+        data.total = (data.total || 0) + 1;
+      } else {
+        // Same day: another visit from this browser.
+        data.count  = (data.count || 0) + 1;
+        data.total  = (data.total || 0) + 1;
+      }
+      writeCounter(data);
+      return data;
+    }
+
+    function renderWidget(data) {
+      var valueEl = document.getElementById('lvValue');
+      var subEl   = document.getElementById('lvSub');
+      if (!valueEl || !subEl) return;
+      valueEl.textContent = String(data.count);
+      subEl.textContent   = 'visits ' + prettyDate(data.date) +
+                            ' (total ' + data.total + ')';
+    }
+
+    function updateVisitorWidget() {
+      try {
+        var data = bumpVisitor();
+        renderWidget(data);
+      } catch (_) {
+        // If localStorage is disabled (private mode, etc.) fall
+        // back to a session-only counter so the widget still shows
+        // a number.
+        window.__samwednaLvFallback = (window.__samwednaLvFallback || 0) + 1;
+        var v = document.getElementById('lvValue');
+        var s = document.getElementById('lvSub');
+        if (v) v.textContent = String(window.__samwednaLvFallback);
+        if (s) s.textContent = 'this session';
+      }
+    }
+
+    // Update now, and refresh once a minute so the date flips
+    // automatically if a reader leaves the tab open past midnight.
+    updateVisitorWidget();
+    setInterval(updateVisitorWidget, 60 * 1000);
+  })();
+  </script>
 </body>
 </html>
