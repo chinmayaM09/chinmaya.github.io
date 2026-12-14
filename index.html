@@ -7,18 +7,18 @@
   <link rel="stylesheet" href="style.css">
 
   <!-- =========================================================
-       Visitor counter widget (LV = today's visitors)
+       Visitor counter widget (LV = total visitors across ALL
+       browsers / devices, not just this one).
+
        Styles are inlined here so the feature works even before
        / without touching style.css. Override freely in style.css.
 
-       The counter is pinned to the bottom-right CORNER (it used to
-       sit at top:50% on the right edge, which dropped it straight
-       over the reading column). A right-edge gutter is reserved on
-       the reading column and the ad slot, so no matter how far the
-       page is scrolled the counter floats in that gutter and never
-       sits on top of the text. It is also click-through
-       (pointer-events: none), so even a visual touch never blocks a
-       button underneath it.
+       The counter is pinned to the bottom-right CORNER. A
+       right-edge gutter is reserved on the reading column and the
+       ad slot, so no matter how far the page is scrolled the
+       counter floats in that gutter and never sits on top of the
+       text. It is also click-through (pointer-events: none), so
+       even a visual touch never blocks a button underneath it.
        ========================================================= -->
   <style>
     .lv-widget {
@@ -66,6 +66,45 @@
       .ad-content { padding-right: 84px; }
     }
   </style>
+
+  <!-- =========================================================
+       Blog content protection styles.
+
+       The reading text is made UNSELECTABLE at the CSS level so
+       there is nothing to cut / copy / paste in the first place.
+       The JS layer (see the bottom of <body>) additionally blocks
+       clipboard events, keyboard shortcuts, right-click, drag and
+       selection-clearing. Interactive elements (buttons, links,
+       inputs) inside the reading area stay fully usable.
+       ========================================================= -->
+  <style>
+    .post-content,
+    .reader-head,
+    .post-date,
+    [data-protect="blog"] {
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;        /* iOS / Safari long-press menu */
+      -webkit-tap-highlight-color: transparent;
+    }
+    /* Re-enable selection on interactive elements inside .reader */
+    .reader button,
+    .reader a,
+    .reader input,
+    .reader textarea,
+    .reader [contenteditable="true"] {
+      -webkit-user-select: auto;
+      -moz-user-select: auto;
+      -ms-user-select: auto;
+      user-select: auto;
+    }
+    /* Block "Save as PDF" / print-based copying of the blog */
+    @media print {
+      .reader, .ad-slot, .lv-widget { display: none !important; }
+    }
+  </style>
 </head>
 <body>
 
@@ -74,7 +113,7 @@
   <header class="site-header">
     <div class="site-header-inner">
       <h1 id="siteTitle">samwedna</h1>
-      <p id="siteTagline">A paginated reading blog</p>
+      <p id="siteTagline">A Spiritual and Science Reconnect</p>
     </div>
   </header>
 
@@ -127,42 +166,51 @@
   </section>
 
   <!-- =========================================================
-       Visitor counter widget: shows LV = today's visitors
-       on the side of the website. See the script at the bottom
-       for the localStorage-based daily counting logic.
+       Visitor counter widget: shows LV = N on the side of the
+       website. N is the GLOBAL visitor count across every
+       browser and device (see the script at the bottom).
        ========================================================= -->
-  <aside class="lv-widget" id="lvWidget" aria-live="polite" aria-label="Today's visitors">
-    <span class="lv-label">LV</span>=<span class="lv-value" id="lvValue">0</span>
-    <span class="lv-sub" id="lvSub">today</span>
+  <aside class="lv-widget" id="lvWidget" aria-live="polite" aria-label="Total visitors">
+    <span class="lv-label">LV</span>=<span class="lv-value" id="lvValue">—</span>
+    <span class="lv-sub" id="lvSub">loading…</span>
   </aside>
 
   <script src="config.js"></script>
   <script src="app.js"></script>
 
   <!-- =========================================================
-       Blog content protection + daily visitor counter.
+       Blog content protection + GLOBAL visitor counter.
        Loaded last so #postContent and #lvWidget already exist.
        ========================================================= -->
   <script>
   (function () {
     "use strict";
 
-    /* ---------------------------------------------------------
-       1) Disable cut / copy / paste on the blog content.
+    /* ===========================================================
+       1) CUT / COPY / PASTE PROTECTION (robust, multi-layer)
 
-          We block three layers so casual visitors can't grab the
-          text through the obvious paths:
-            a) clipboard events (cut, copy, paste) -> preventDefault
-            b) keyboard shortcuts Ctrl+X / Ctrl+C / Ctrl+V (and
-               Cmd+X/C/V on Mac) when the focus is inside blog
-               content
-            c) the contextmenu (right-click) inside blog content,
-               since that menu exposes Cut/Copy/Paste entries
+          Layer A — CSS: user-select:none on the reading text so
+                    nothing can be selected in the first place
+                    (see the <style> block in <head>).
+
+          Layer B — JS: block clipboard events (cut/copy/paste and
+                    their before* variants), the right-click menu,
+                    selectstart, dragstart, and every keyboard
+                    shortcut that triggers cut/copy/paste:
+                      Ctrl/Cmd + X / C / V
+                      Ctrl  + Insert   (copy)
+                      Shift + Delete   (cut)
+                      Shift + Insert   (paste)
+
+          Layer C — JS: clear any selection that ends up inside
+                    protected content (Ctrl+A, drag-from-outside,
+                    etc.) so the clipboard always ends up empty.
 
           Protection is scoped to elements that carry
-          data-protect="blog" plus the .post-content area, so form
-          fields and the ad slot keep working normally.
-       --------------------------------------------------------- */
+          data-protect="blog" plus .post-content / .reader-head /
+          .post-date / .reader, so form fields, the ad slot and the
+          sidebar keep working normally.
+       =========================================================== */
     var protectedRoots = [
       document.getElementById('postContent'),
       document.querySelector('.reader')
@@ -170,162 +218,372 @@
 
     function isInsideProtected(target) {
       if (!target || !target.closest) return false;
-      return target.closest('[data-protect="blog"], .post-content, .reader') !== null;
+      return target.closest(
+        '[data-protect="blog"], .post-content, .reader-head, .post-date, .reader'
+      ) !== null;
+    }
+
+    function isInteractive(target) {
+      if (!target) return false;
+      var tag = (target.tagName || '').toUpperCase();
+      return tag === 'INPUT' || tag === 'TEXTAREA' ||
+             tag === 'BUTTON' || tag === 'SELECT' ||
+             target.isContentEditable === true;
+    }
+
+    function clearSelectionIfProtected() {
+      try {
+        var sel = window.getSelection();
+        if (!sel || sel.isCollapsed || sel.rangeCount === 0) return;
+        var node = sel.anchorNode;
+        var el = node && (node.parentElement || node);
+        if (el && isInsideProtected(el)) {
+          sel.removeAllRanges();
+        }
+      } catch (_) {}
     }
 
     protectedRoots.forEach(function (root) {
-      ['cut', 'copy', 'paste'].forEach(function (eventName) {
-        root.addEventListener(eventName, function (e) {
+      /* Block clipboard events (capture phase so we run first).
+         Includes the before* variants some browsers fire. */
+      ['cut', 'copy', 'paste', 'beforecopy', 'beforecut', 'beforepaste'].forEach(function (ev) {
+        root.addEventListener(ev, function (e) {
           e.preventDefault();
           e.stopPropagation();
-          if (e.clipboardData) { try { e.clipboardData.setData('text/plain', ''); } catch (_) {} }
+          try { if (e.clipboardData) e.clipboardData.setData('text/plain', ''); } catch (_) {}
           return false;
         }, true);
       });
 
-      // Block the right-click menu inside the blog content so the
-      // Cut/Copy/Paste entries are not reachable from there either.
+      /* Block the right-click menu inside blog content so the
+         Cut/Copy/Paste entries are not reachable from there. */
       root.addEventListener('contextmenu', function (e) {
+        if (isInsideProtected(e.target)) { e.preventDefault(); e.stopPropagation(); return false; }
+      }, true);
+
+      /* Stop text selection from even starting. Allow it on
+         interactive elements (inputs, textareas, contenteditable). */
+      root.addEventListener('selectstart', function (e) {
+        if (!isInsideProtected(e.target)) return;
+        if (isInteractive(e.target)) return;
+        e.preventDefault();
+        return false;
+      }, true);
+
+      /* Some browsers don't fire selectstart reliably; clear any
+         selection that landed inside protected text right after
+         mouseup (covers double-click word select, triple-click
+         paragraph select, and drag selection). */
+      root.addEventListener('mouseup', function () {
+        setTimeout(clearSelectionIfProtected, 0);
+      }, true);
+
+      /* Block drag-start on text inside blog content. */
+      root.addEventListener('dragstart', function (e) {
         if (isInsideProtected(e.target)) { e.preventDefault(); return false; }
       }, true);
 
-      // Block Ctrl/Cmd + X / C / V inside the blog content.
+      /* Block every keyboard shortcut that triggers cut/copy/paste:
+            Ctrl/Cmd + X / C / V          (the common ones)
+            Ctrl  + Insert                (legacy copy)
+            Shift + Delete                (legacy cut)
+            Shift + Insert                (legacy paste) */
       root.addEventListener('keydown', function (e) {
         if (!isInsideProtected(e.target)) return;
         var key = (e.key || '').toLowerCase();
-        var ctrl = e.ctrlKey || e.metaKey;
-        if (ctrl && (key === 'x' || key === 'c' || key === 'v')) {
+        var ctrl  = e.ctrlKey || e.metaKey;
+        var shift = e.shiftKey;
+        if ((ctrl && (key === 'x' || key === 'c' || key === 'v')) ||
+            (e.ctrlKey  && e.key === 'Insert') ||
+            (shift      && (e.key === 'Delete' || e.key === 'Insert'))) {
           e.preventDefault();
           e.stopPropagation();
           return false;
         }
       }, true);
-
-      // Also stop drag-start on text inside blog content, which is
-      // another common path to a copy.
-      root.addEventListener('dragstart', function (e) {
-        if (isInsideProtected(e.target)) { e.preventDefault(); return false; }
-      }, true);
     });
 
-    // Hard-block the document-level clipboard events too, but ONLY
-    // when the current selection is inside blog content. This keeps
-    // copy/paste working elsewhere (e.g. ad slot, future forms).
-    ['cut', 'copy', 'paste'].forEach(function (eventName) {
-      document.addEventListener(eventName, function (e) {
+    /* Document-level fallback: block clipboard events whenever the
+       current selection is inside blog content. This catches the
+       case where focus is on <body> (not inside .reader) but the
+       user selected protected text via Ctrl+A or a drag that started
+       outside the reading area. */
+    ['cut', 'copy', 'paste', 'beforecopy', 'beforecut'].forEach(function (ev) {
+      document.addEventListener(ev, function (e) {
         var sel = window.getSelection && window.getSelection();
         var node = sel && sel.anchorNode;
-        if (node && isInsideProtected(node.parentElement || node)) {
+        var el = node && (node.parentElement || node);
+        if (el && isInsideProtected(el)) {
           e.preventDefault();
-          if (e.clipboardData) { try { e.clipboardData.setData('text/plain', ''); } catch (_) {} }
+          e.stopPropagation();
+          try { if (e.clipboardData) e.clipboardData.setData('text/plain', ''); } catch (_) {}
+          return false;
         }
       }, true);
     });
 
-    /* ---------------------------------------------------------
-       2) Daily visitor counter -> shows LV = N on the side.
+    /* Clear any selection that ends up inside protected content
+       after a selectionchange (Ctrl+A, drag-from-outside-into-post,
+       triple-click, etc.). Throttled with requestAnimationFrame so
+       it does not run hot during a drag. */
+    var clearScheduled = false;
+    document.addEventListener('selectionchange', function () {
+      if (clearScheduled) return;
+      clearScheduled = true;
+      if (window.requestAnimationFrame) {
+        window.requestAnimationFrame(function () { clearSelectionIfProtected(); clearScheduled = false; });
+      } else {
+        setTimeout(function () { clearSelectionIfProtected(); clearScheduled = false; }, 16);
+      }
+    }, true);
 
-          This is a static, backend-less blog, so the counter is
-          stored in localStorage per browser. It counts the number
-          of visits made from THIS browser today, and resets at the
-          start of a new calendar day (Asia/Kolkata by default).
+    /* ===========================================================
+       2) GLOBAL VISITOR COUNTER -> shows LV = N on the side.
 
-          To count UNIQUE VISITORS ACROSS ALL READERS you need a
-          backend (a tiny PHP/Node endpoint or a service such as
-          GoatCounter / Fathom). The shape of the widget will stay
-          the same; only the source of `count` changes.
-       --------------------------------------------------------- */
-    var TZ = 'Asia/Kolkata'; // matches the configured user timezone
+          N is the TOTAL number of visitors across EVERY browser
+          and device, not just this one. It is backed by a shared
+          counter service so every reader sees the same growing
+          number.
 
-    function todayKey() {
-      // YYYY-MM-DD in the configured timezone.
+          =========================================================
+          ACTIVE CONFIG: COUNTER_MODE = 'countapi'
+          =========================================================
+          This is the GitHub-Pages-ready setup. It calls a free,
+          no-signup counter API straight from the browser, so the
+          blog needs NO backend at all. Just upload the static
+          files (index.html + style.css + config.js + app.js +
+          posts/) to GitHub Pages and the global counter works.
+          =========================================================
+
+          Two modes are supported (set COUNTER_MODE below):
+
+            'countapi'  -> ACTIVE. Uses the free, no-signup counter
+                           API at https://countapi.mileshilliard.com
+                           (a community revival of the original
+                           countapi.xyz). Zero backend, zero setup,
+                           works on GitHub Pages out of the box.
+
+            'self'      -> OPTIONAL. Uses your own Cloudflare Worker
+                           (see counter-worker.js). Choose this if you
+                           want the counter fully under your own
+                           control instead of relying on the public
+                           API. Deploy the Worker once on Cloudflare's
+                           free tier, then set COUNTER_MODE = 'self'
+                           and fill in SELF_HIT_URL / SELF_GET_URL
+                           with your Worker URL below. NOTE: GitHub
+                           Pages cannot run PHP, so counter.php only
+                           works on a separate PHP-capable host.
+
+          On every page load the counter is incremented ONCE (this
+          visit), then refreshed read-only every minute so other
+          people's visits show up too. At midnight (Asia/Kolkata)
+          the daily counter rolls over automatically.
+
+          The last good value is cached in localStorage so if the
+          counter service is briefly unreachable the widget still
+          shows a sane number instead of a blank.
+       =========================================================== */
+
+    /* ---- CONFIG --------------------------------------------------
+       Change COUNTER_MODE to 'self' ONLY if you have deployed your
+       own Cloudflare Worker (counter-worker.js) and want to use it
+       instead of the public countapi service.
+       ----------------------------------------------------------- */
+    var COUNTER_MODE = 'countapi';          // ACTIVE — works on GitHub Pages, no backend
+
+    // 'self' mode endpoints (used ONLY when COUNTER_MODE === 'self').
+    // Replace <your-subdomain> with your Cloudflare Worker subdomain
+    // after deploying counter-worker.js. Leave as-is for 'countapi'.
+    var SELF_HIT_URL = 'https://samwedna-counter.<your-subdomain>.workers.dev?action=hit';
+    var SELF_GET_URL = 'https://samwedna-counter.<your-subdomain>.workers.dev?action=get';
+
+    // 'countapi' mode namespace keys (keep them unique to your site):
+    var COUNTER_HOST = 'https://countapi.mileshilliard.com';
+    var NS           = 'samwedna';
+    var TOTAL_KEY    = NS + '_visits_total';
+
+    var TZ = 'Asia/Kolkata';                 // day-rollover timezone
+    /* ----------------------------------------------------------- */
+
+    function dailyKey() {
       var parts = new Intl.DateTimeFormat('en-CA', {
         timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit'
       }).formatToParts(new Date());
       var y = parts.find(function (p) { return p.type === 'year'; }).value;
       var m = parts.find(function (p) { return p.type === 'month'; }).value;
       var d = parts.find(function (p) { return p.type === 'day'; }).value;
-      return y + '-' + m + '-' + d;
+      return NS + '_visits_' + y + '-' + m + '-' + d;
+    }
+
+    function todayISO() {
+      var k = dailyKey();
+      return k.slice(-10);                   // YYYY-MM-DD
     }
 
     function prettyDate(iso) {
-      // e.g. "13 Dec 2026"
-      var m = ['Jan','Feb','Mar','Apr','May','Jun',
-               'Jul','Aug','Sep','Oct','Nov','Dec'];
+      var months = ['Jan','Feb','Mar','Apr','May','Jun',
+                    'Jul','Aug','Sep','Oct','Nov','Dec'];
       var p = iso.split('-');
-      return p[2] + ' ' + m[parseInt(p[1], 10) - 1] + ' ' + p[0];
+      return p[2] + ' ' + months[parseInt(p[1], 10) - 1] + ' ' + p[0];
     }
 
-    function readCounter() {
+    /* ---- low-level fetch helper (XHR, works everywhere) ------- */
+    function fetchJSON(url, done, fail) {
       try {
-        var raw = localStorage.getItem('samwedna_lv');
+        var xhr = new XMLHttpRequest();
+        xhr.open('GET', url, true);
+        xhr.timeout = 9000;
+        xhr.onload = function () {
+          if (xhr.status === 200) {
+            try { done(JSON.parse(xhr.responseText)); }
+            catch (e) { fail(e); }
+          } else { fail(new Error('HTTP ' + xhr.status)); }
+        };
+        xhr.ontimeout = function () { fail(new Error('timeout')); };
+        xhr.onerror   = function () { fail(new Error('network')); };
+        xhr.send();
+      } catch (e) { fail(e); }
+    }
+
+    function apiHit(key, done, fail) {
+      fetchJSON(COUNTER_HOST + '/api/v1/hit/' + encodeURIComponent(key), done, fail);
+    }
+    function apiGet(key, done, fail) {
+      fetchJSON(COUNTER_HOST + '/api/v1/get/' + encodeURIComponent(key), done, fail);
+    }
+
+    /* ---- localStorage cache (fallback display only) ----------- */
+    function cacheSet(total, today, iso) {
+      try {
+        localStorage.setItem('samwedna_lv_cache', JSON.stringify({
+          total: total, today: today, date: iso, ts: Date.now()
+        }));
+      } catch (_) {}
+    }
+    function cacheGet() {
+      try {
+        var raw = localStorage.getItem('samwedna_lv_cache');
         if (!raw) return null;
         return JSON.parse(raw);
       } catch (_) { return null; }
     }
 
-    function writeCounter(data) {
-      try { localStorage.setItem('samwedna_lv', JSON.stringify(data)); }
-      catch (_) {}
-    }
+    /* ---- counter state ---------------------------------------- */
+    var state = { total: null, today: null, dateISO: null, hitDone: false };
 
-    function bumpVisitor() {
-      var today = todayKey();
-      var data = readCounter();
+    function renderWidget() {
+      var v = document.getElementById('lvValue');
+      var s = document.getElementById('lvSub');
+      var w = document.getElementById('lvWidget');
+      if (!v || !s) return;
 
-      if (!data) {
-        // First ever visit from this browser.
-        data = { date: today, count: 1, total: 1 };
-      } else if (data.date !== today) {
-        // New day: reset the daily counter, keep the running total.
-        data.date  = today;
-        data.count = 1;
-        data.total = (data.total || 0) + 1;
+      var total = state.total;
+      var today = state.today;
+      var iso   = state.dateISO;
+
+      if (total == null) {                       // fall back to cache
+        var c = cacheGet();
+        if (c) { total = c.total; today = c.today; iso = c.date; }
+      }
+
+      v.textContent = (total != null) ? String(total) : '—';
+
+      if (iso) {
+        s.textContent = prettyDate(iso) +
+                        (today != null ? ' · ' + today + ' today' : '');
       } else {
-        // Same day: another visit from this browser.
-        data.count  = (data.count || 0) + 1;
-        data.total  = (data.total || 0) + 1;
+        s.textContent = 'visitors';
       }
-      writeCounter(data);
-      return data;
-    }
 
-    function renderWidget(data) {
-      var valueEl = document.getElementById('lvValue');
-      var subEl   = document.getElementById('lvSub');
-      var widget  = document.getElementById('lvWidget');
-      if (!valueEl || !subEl) return;
-      valueEl.textContent = String(data.count);
-      // Keep the visible sub-line short (just the date) so the widget
-      // stays compact and never crowbars into the blog. The full
-      // detail (visits today / running total) goes into the tooltip.
-      subEl.textContent   = prettyDate(data.date);
-      if (widget) {
-        widget.title = prettyDate(data.date) + ' — ' + data.count +
-                       ' visit(s) today · ' + data.total + ' total';
+      if (w) {
+        var tip = [];
+        if (total != null) tip.push(total + ' total visitors (all browsers)');
+        if (today != null && iso) tip.push(today + ' today (' + prettyDate(iso) + ')');
+        if (tip.length === 0) tip.push('loading visitor count…');
+        w.title = tip.join(' · ');
       }
     }
 
-    function updateVisitorWidget() {
-      try {
-        var data = bumpVisitor();
-        renderWidget(data);
-      } catch (_) {
-        // If localStorage is disabled (private mode, etc.) fall
-        // back to a session-only counter so the widget still shows
-        // a number.
-        window.__samwednaLvFallback = (window.__samwednaLvFallback || 0) + 1;
-        var v = document.getElementById('lvValue');
-        var s = document.getElementById('lvSub');
-        if (v) v.textContent = String(window.__samwednaLvFallback);
-        if (s) s.textContent = 'this session';
+    /* Register THIS visit exactly once (increment global counters). */
+    function registerVisit() {
+      var iso = todayISO();
+      state.dateISO = iso;
+
+      if (COUNTER_MODE === 'self') {
+        fetchJSON(SELF_HIT_URL, function (j) {
+          state.total = (j && typeof j.total === 'number') ? j.total : null;
+          state.today = (j && typeof j.today === 'number') ? j.today : null;
+          state.dateISO = (j && j.date) ? j.date : iso;
+          state.hitDone = true;
+          cacheSet(state.total, state.today, state.dateISO);
+          renderWidget();
+        }, function () { state.hitDone = true; renderWidget(); });
+      } else {
+        var pending = 2;
+        function doneOne() { pending--; if (pending === 0) {
+          state.hitDone = true;
+          cacheSet(state.total, state.today, state.dateISO);
+          renderWidget();
+        } }
+        function failOne() { pending--; if (pending === 0) { state.hitDone = true; renderWidget(); } }
+
+        apiHit(TOTAL_KEY, function (res) {
+          state.total = (res && typeof res.value === 'number') ? res.value : null;
+          doneOne();
+        }, failOne);
+
+        apiHit(dailyKey(), function (res) {
+          state.today = (res && typeof res.value === 'number') ? res.value : null;
+          doneOne();
+        }, failOne);
       }
     }
 
-    // Update now, and refresh once a minute so the date flips
-    // automatically if a reader leaves the tab open past midnight.
-    updateVisitorWidget();
-    setInterval(updateVisitorWidget, 60 * 1000);
+    /* Read-only refresh (no increment). Runs every minute so other
+       visitors' page loads show up, and so the date flips at
+       midnight. If the day rolled over since the last refresh, we
+       also register one visit in the new day's counter. */
+    function refreshCounters() {
+      var iso = todayISO();
+      var dayRolled = (state.dateISO && state.dateISO !== iso);
+      state.dateISO = iso;
+
+      if (COUNTER_MODE === 'self') {
+        fetchJSON(dayRolled ? SELF_HIT_URL : SELF_GET_URL, function (j) {
+          if (j && typeof j.total === 'number') state.total = j.total;
+          if (j && typeof j.today === 'number') state.today = j.today;
+          if (j && j.date) state.dateISO = j.date;
+          cacheSet(state.total, state.today, state.dateISO);
+          renderWidget();
+        }, function () { renderWidget(); });
+        return;
+      }
+
+      apiGet(TOTAL_KEY, function (res) {
+        if (res && typeof res.value === 'number') state.total = res.value;
+        cacheSet(state.total, state.today, state.dateISO);
+        renderWidget();
+      }, function () { renderWidget(); });
+
+      if (dayRolled) {
+        apiHit(dailyKey(), function (res) {
+          if (res && typeof res.value === 'number') state.today = res.value;
+          cacheSet(state.total, state.today, state.dateISO);
+          renderWidget();
+        }, function () { renderWidget(); });
+      } else {
+        apiGet(dailyKey(), function (res) {
+          if (res && typeof res.value === 'number') state.today = res.value;
+          cacheSet(state.total, state.today, state.dateISO);
+          renderWidget();
+        }, function () { renderWidget(); });
+      }
+    }
+
+    /* ---- init: show cached value immediately, then count ------- */
+    renderWidget();
+    registerVisit();
+    setInterval(refreshCounters, 60 * 1000);
   })();
   </script>
 </body>
