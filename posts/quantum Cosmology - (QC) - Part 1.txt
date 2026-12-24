@@ -1,0 +1,178 @@
+From the Schrödinger Equation to the Wheeler–DeWitt Equation:
+Quantum Cosmology and the Wavefunction of the Universe
+
+Introduction
+
+Quantum cosmology is the attempt to apply quantum theory to the universe as a whole, especially to its earliest moments and to the question of its initial conditions. It is not a completed theory. It is a set of ideas, toy models, and semiclassical approximations built around the hope that quantum gravity will one day explain why the universe began in a particular state. The ordinary Schrödinger equation is the natural starting point because it is the central equation of nonrelativistic quantum mechanics. But as soon as one tries to apply it to the cosmos, two problems appear. First, the universe is not a quantum particle moving in an external potential; it is spacetime itself, governed by general relativity. Second, general relativity is background-independent: there is no fixed external time in which the universe evolves. These facts force a move from the time-dependent Schrödinger equation to the time-independent Schrödinger equation as an analogy, and then beyond both to the Wheeler–DeWitt equation.
+
+This essay explains that progression. It begins with the TDSE and TISE in ordinary quantum mechanics, then discusses why neither can be the fundamental equation of cosmology. It introduces the Wheeler–DeWitt equation as a Hamiltonian constraint, explains minisuperspace models, the wavefunction of the universe, the problem of time, the semiclassical emergence of time, and the role of inflation and cosmological perturbations. The conclusion is that quantum cosmology uses TDSE-like and TISE-like structures only in effective or semiclassical regimes; the fundamental equation, if it exists, is a constrained Wheeler–DeWitt-type equation whose interpretation remains unresolved.
+
+1. TDSE and TISE in ordinary quantum mechanics
+
+The time-dependent Schrödinger equation is
+
+iħ ∂ψ(r,t)/∂t = Ĥ ψ(r,t),
+
+where, for a nonrelativistic particle,
+
+Ĥ = -(ħ²/2m) ∇² + V(r,t).
+
+The TDSE is an equation of motion. Given an initial wavefunction ψ(r,0), it determines the state at later times. Time is an external parameter. The equation is first order in time, linear, and preserves the norm of the state. It describes interference, tunneling, transitions, and the evolution of superpositions.
+
+The time-independent Schrödinger equation is
+
+Ĥ φ(r) = E φ(r),
+
+usually when Ĥ does not depend on time. It is an eigenvalue problem. It asks which spatial wavefunctions are stationary and what energies they have. If φ_E solves the TISE, then
+
+ψ_E(r,t) = φ_E(r) exp(-iEt/ħ)
+
+solves the TDSE. The probability density |ψ_E|² = |φ_E|² is time-independent, although the phase evolves. A general solution is a superposition
+
+ψ(r,t) = Σ_n c_n φ_n(r) exp(-iE_n t/ħ),
+
+with coefficients fixed by the initial state. Thus the TISE supplies the energy eigenbasis, while the TDSE describes how a general superposition evolves.
+
+This distinction is crucial for quantum cosmology. The TDSE presupposes a background time and a Hamiltonian that generates evolution with respect to that time. The TISE presupposes a time-independent Hamiltonian and asks for stationary energy eigenstates. Neither presupposition is obviously available for the universe as a whole.
+
+2. Why the ordinary Schrödinger equation is not the equation of the cosmos
+
+It is tempting to say that the universe has a wavefunction Ψ and that it evolves by the TDSE. But this is not how general relativity works. In general relativity, spacetime is dynamical. The metric is not a fixed background; it is a variable. The split of spacetime into “space” and “time” is not fundamental but depends on a choice of foliation. In the canonical formulation, one writes the spacetime metric in ADM form,
+
+ds² = -N² dt² + h_ij (dx^i + N^i dt)(dx^j + N^j dt),
+
+where h_ij is the induced metric on a spatial slice, N is the lapse, and N^i is the shift. The lapse and shift are not physical dynamical variables; they encode the choice of slicing and coordinates. The true dynamical variables are the spatial geometry h_ij and matter fields φ.
+
+Because general relativity is invariant under spacetime diffeomorphisms, the canonical Hamiltonian is not an ordinary Hamiltonian but a constraint:
+
+H[N,N^i] = ∫ d³x (N H + N^i H_i).
+
+The momentum constraint H_i = 0 generates spatial diffeomorphisms, and the Hamiltonian constraint H = 0 generates time reparametrizations. The vanishing of the Hamiltonian constraint means that there is no external time parameter in the canonical theory. Time is encoded relationally in the configuration of the gravitational and matter fields.
+
+This is why the TDSE cannot simply be applied to the whole universe. The TDSE has the form iħ ∂_t Ψ = Ĥ Ψ, with an external t. In canonical quantum gravity, there is no such external t. The Hamiltonian is a constraint, not a generator of evolution with respect to a preferred time. The analogue of the Schrödinger equation becomes a constraint equation, and that is the Wheeler–DeWitt equation.
+
+The TISE is a closer analogy because it is an eigenvalue equation rather than a time-evolution equation. The Wheeler–DeWitt equation is often described as a “time-independent Schrödinger equation for the universe,” but this analogy is misleading if taken too literally. The TISE has a nonzero energy eigenvalue E and a fixed Hamiltonian; the Wheeler–DeWitt equation is a Hamiltonian constraint with zero total Hamiltonian and no external time. It is a constrained equation on the space of all spatial geometries and matter configurations, not a stationary-state equation in an ordinary Hilbert space.
+
+3. The Wheeler–DeWitt equation
+
+The Wheeler–DeWitt equation is obtained by quantizing the Hamiltonian constraint of general relativity. In the metric representation, the wavefunctional is
+
+Ψ[h_ij(x), φ(x)],
+
+a functional of the spatial metric and matter fields on a three-dimensional slice. The momentum constraint becomes
+
+H_i Ψ = 0,
+
+which expresses invariance under spatial diffeomorphisms, and the Hamiltonian constraint becomes
+
+Ĥ Ψ[h_ij, φ] = 0.
+
+Schematically, ignoring factor ordering and regularization,
+
+[ -(ħ²/2) G_ijkl δ²/(δh_ij δh_kl)
+  -(ħ²/2) δ²/(δφ²)
+  + V(h,φ) ] Ψ = 0,
+
+where G_ijkl is the DeWitt supermetric on the space of three-metrics, V contains the spatial curvature and matter potential, and the precise signs and coefficients depend on conventions. The configuration space of all three-geometries modulo diffeomorphisms is called superspace. The Wheeler–DeWitt equation is a functional differential equation on superspace.
+
+Several features distinguish it from the TDSE and TISE:
+
+1. There is no time variable. The equation is a constraint, not an evolution equation with respect to an external t.
+2. It is not an ordinary eigenvalue equation. The Hamiltonian is constrained to vanish; there is no external energy eigenvalue E.
+3. It is formally elliptic or hyperbolic depending on the region of superspace, and its mathematical status is difficult. Superspace is infinite-dimensional, and the equation suffers from factor-ordering ambiguities, regularization problems, and an ill-defined inner product.
+4. The wavefunctional is not a probability amplitude in the ordinary sense. The lack of a preferred time and a positive-definite inner product makes the probabilistic interpretation subtle.
+5. The equation is a constraint of canonical quantum gravity, not a complete theory. It must be supplemented by boundary conditions, a measure, a Hilbert-space construction, and an interpretation.
+
+In short, the Wheeler–DeWitt equation is the closest quantum-cosmological analogue of the TISE, but it is a constraint equation for a timeless wavefunction. It says that the quantum state of the universe is annihilated by the Hamiltonian constraint. It does not say that the universe evolves in an external time.
+
+4. Minisuperspace: making the equation tractable
+
+The full Wheeler–DeWitt equation is extremely difficult. Quantum cosmologists therefore often truncate superspace to a finite-dimensional “minisuperspace.” The most common example is a homogeneous, isotropic Friedmann–Robertson–Walker universe with scale factor a(t) and a scalar field φ(t). The metric is
+
+ds² = -N²(t) dt² + a²(t) dΩ_3²,
+
+and the matter is a homogeneous scalar field. After imposing the constraint and choosing a simple factor ordering, the Wheeler–DeWitt equation takes a form like
+
+[ -(ħ²/2) ∂²/∂a²
+  + (ħ²/2a²) ∂²/∂φ²
+  + U(a,φ) ] Ψ(a,φ) = 0,
+
+up to signs and factor-ordering choices. The potential U(a,φ) includes the curvature term, the cosmological constant, and the scalar-field potential. This equation is a two-dimensional partial differential equation. It is not the TDSE, because there is no external time; a and φ are both configuration variables. It is not the ordinary TISE either, because the “energy” is constrained to zero and the configuration space is gravitational.
+
+Minisuperspace models are toy models. They ignore inhomogeneous gravitational degrees of freedom and are not full quantum gravity. Nevertheless, they are useful because they capture the conceptual issues: the absence of time, the choice of boundary conditions, the emergence of classical spacetime, and the possibility of quantum tunneling from “nothing” or from a classically forbidden region. They also allow one to study the semiclassical limit, where the wavefunction oscillates rapidly and a classical Friedmann universe emerges.
+
+5. The wavefunction of the universe and boundary conditions
+
+In quantum cosmology, the central object is the “wavefunction of the universe” Ψ[h_ij, φ]. The Wheeler–DeWitt equation alone does not determine Ψ; one needs a boundary condition. Two famous proposals are the no-boundary proposal and the tunneling proposal.
+
+The no-boundary proposal, associated with Hartle and Hawking, defines the wavefunction as a path integral over compact Euclidean four-geometries with no boundary. In the semiclassical approximation,
+
+Ψ ~ Σ exp(-S_E/ħ),
+
+where S_E is the Euclidean action. The idea is that the universe has no initial boundary in space or time; the geometry closes off smoothly in imaginary time. In simple minisuperspace models, this produces a wavefunction that, in the classically allowed region, is a superposition of expanding and contracting branches. It can predict a nearly scale-invariant spectrum of perturbations when combined with inflation, although the precise predictions and the mathematical status of the proposal are debated.
+
+The tunneling proposal, associated with Vilenkin, instead interprets the universe as tunneling from a classically forbidden region, often “from nothing,” with a wavefunction that is predominantly outgoing in the expanding direction. It gives different semiclassical amplitudes and can lead to different predictions for the initial state.
+
+These proposals are not derivations from a complete theory of quantum gravity. They are boundary conditions imposed on an approximate Wheeler–DeWitt equation. Their interpretation depends on how one handles the Euclidean path integral, the contour of integration, the measure, and the role of decoherence. They are best regarded as semiclassical models of initial conditions, not as final answers.
+
+6. The problem of time
+
+The deepest conceptual issue in quantum cosmology is the problem of time. The Wheeler–DeWitt equation is timeless: Ĥ Ψ = 0. There is no external t in which Ψ evolves. Yet the observed universe clearly has a history: it was denser and hotter in the past, it expands, and structures form. How can a timeless wavefunction describe a time-dependent world?
+
+Several responses have been proposed.
+
+The frozen formalism. In the canonical quantization of generally covariant systems, the wavefunction is annihilated by the Hamiltonian constraint. If one chooses a particular variable as a clock, the remaining variables may appear to evolve with respect to it. But the choice of clock is not unique, and the full state is frozen. This is sometimes called the “problem of time” or the “frozen formalism.”
+
+Relational time. Time may be emergent and relational. One does not need an external clock; one can use one physical subsystem as a clock and describe the rest relative to it. In the Page–Wootters approach, a global constraint state is decomposed into conditional states, and apparent time evolution arises from correlations between the clock and the rest of the universe. This is an interesting interpretive move, but it does not solve all technical problems of quantum gravity.
+
+Semiclassical time. In the WKB approximation, one writes
+
+Ψ ~ A exp(iS/ħ).
+
+If S varies rapidly, the Wheeler–DeWitt equation reduces to a Hamilton–Jacobi equation for S, which describes a classical spacetime. The gradient of S defines a vector field on superspace, and along its integral curves one can define a semiclassical time. Matter fields then obey a Schrödinger-like equation with respect to that emergent time. In this sense, the TDSE emerges approximately in a semiclassical sector of quantum cosmology. Time is not fundamental in the Wheeler–DeWitt equation; it is emergent from the semiclassical wavefunction.
+
+Decoherence. The wavefunction of the universe may be a superposition of many semiclassical branches. Decoherence can suppress interference between branches and select a classical history. This does not remove the timelessness of the fundamental constraint, but it explains why observers perceive a classical time and a classical spacetime.
+
+The problem of time is not merely philosophical. It affects the definition of probabilities, the inner product, the interpretation of the wavefunction, and the prediction of observables. A complete theory of quantum gravity would need to address it. The Wheeler–DeWitt equation by itself does not.
+
+7. Semiclassical emergence of the Schrödinger equation
+
+Although the Wheeler–DeWitt equation is timeless, the ordinary Schrödinger equation can emerge in a semiclassical approximation. This is important because it explains how quantum cosmology connects to ordinary quantum mechanics and to cosmological perturbation theory.
+
+Suppose the wavefunction has the WKB form
+
+Ψ(h,φ) ≈ A(h) exp(iS(h)/ħ) χ(φ;h),
+
+where h denotes gravitational variables and φ denotes matter variables. The phase S satisfies the gravitational Hamilton–Jacobi equation. The gradient of S defines a classical trajectory in superspace. Along this trajectory, one can define a time parameter t by following the flow of S. The matter wavefunction χ then obeys a Schrödinger equation of the form
+
+iħ ∂χ/∂t = Ĥ_matter(t) χ,
+
+where Ĥ_matter depends on the classical background. This is how the TDSE appears as an effective equation for matter on a classical expanding universe.
+
+This semiclassical derivation is not exact. It relies on a separation of gravitational and matter degrees of freedom, a WKB approximation, and a choice of clock. It also faces issues of backreaction and quantum gravitational corrections. But it shows why ordinary quantum mechanics can be recovered from a timeless Wheeler–DeWitt framework in the appropriate limit. The TDSE is not the fundamental equation of the cosmos; it is an effective equation for matter in a semiclassical background.
+
+The TISE also appears in this context as the energy-eigenvalue equation for matter modes on a stationary or slowly varying background. For example, in a static patch of de Sitter space or in a stationary black-hole background, matter modes can be decomposed into frequencies and obey time-independent equations. But the full cosmological state is not a single energy eigenstate of the universe in the ordinary sense.
+
+8. Inflation, perturbations, and the observational interface
+
+Quantum cosmology is often discussed in connection with inflation. Inflation is a period of rapid expansion driven by a scalar field or another effective component. It provides a dynamical mechanism for producing a nearly scale-invariant spectrum of density perturbations. The standard calculation treats the inflationary background classically and the perturbations quantum mechanically. The inflaton and metric perturbations are decomposed into modes, and each mode obeys a Schrödinger-like equation with a time-dependent frequency. The resulting quantum fluctuations are stretched beyond the horizon and become classical perturbations.
+
+This is not a direct application of the TDSE to the whole universe. It is quantum field theory in a curved, time-dependent background. The background time is provided by the classical Friedmann evolution. The quantum state of the perturbations is a Gaussian state, and its evolution is governed by the mode equations. The Wheeler–DeWitt equation may provide the underlying quantum-cosmological setting, but the actual perturbation calculation uses semiclassical gravity and QFT in curved spacetime.
+
+The observational successes of inflationary cosmology—the cosmic microwave background, the large-scale structure of the universe—are impressive, but they do not prove that the Wheeler–DeWitt equation is the correct fundamental equation. They show that a semiclassical quantum-cosmological framework can make testable predictions. The deepest questions of quantum cosmology—the origin of the initial state, the nature of time, the meaning of the wavefunction of the universe—remain beyond current observations.
+
+9. Interpretations and limitations
+
+Quantum cosmology is interpretation-laden. The Wheeler–DeWitt equation lacks a preferred time and a positive-definite inner product. The wavefunction of the universe is not a probability amplitude in the usual sense. Different interpretations of quantum mechanics—Copenhagen, Everettian, relational, decoherent histories—lead to different ways of understanding the wavefunction and probabilities. The no-boundary and tunneling proposals depend on choices of contour, measure, and semiclassical approximation. Factor ordering in the Wheeler–DeWitt equation is ambiguous. The full superspace equation is not rigorously defined. Minisuperspace models are truncations that may miss important physics.
+
+Moreover, the Wheeler–DeWitt equation is a constraint of canonical quantum gravity, but canonical quantum gravity is not a complete theory. It is one approach among several, alongside loop quantum gravity, string theory, causal dynamical triangulations, and asymptotic safety. Different approaches may lead to different quantum-cosmological equations. The Wheeler–DeWitt equation is best regarded as a schematic framework, not a final theory.
+
+There is also a danger of overinterpreting the “wavefunction of the universe.” In ordinary quantum mechanics, the wavefunction describes a system relative to an external observer and an external time. In quantum cosmology, there is no external observer and no external time. The wavefunction is a functional on superspace, and its interpretation must be relational or decoherent. It is not a wavefunction in the same sense as a particle wavefunction.
+
+10. Conclusion
+
+The TDSE, TISE, and Wheeler–DeWitt equation form a conceptual ladder. The TDSE describes time evolution in ordinary quantum mechanics with an external time. The TISE describes stationary states and energy eigenvalues when the Hamiltonian is time-independent. The Wheeler–DeWitt equation is the quantum-cosmological analogue of a constrained TISE: it is a Hamiltonian constraint on a wavefunctional of spatial geometry and matter, with no external time. It is not the TDSE of the universe, and it is not an ordinary energy eigenvalue equation.
+
+Quantum cosmology uses TDSE-like equations in semiclassical regimes, where a classical background provides an emergent time and matter fields obey an effective Schrödinger equation. It uses TISE-like equations for stationary modes and energy eigenstates on fixed backgrounds. But the fundamental quantum-cosmological equation, if the Wheeler–DeWitt framework is on the right track, is a timeless constraint. The observed arrow of time and classical spacetime must emerge from the semiclassical wavefunction, decoherence, and relational clocks.
+
+The wavefunction of the universe, the no-boundary and tunneling proposals, and minisuperspace models are attempts to give boundary conditions and approximations to this timeless equation. They are not complete theories. They are bridges between quantum mechanics and general relativity, and they highlight the deep problem of time in quantum gravity. The ordinary Schrödinger equation is not the equation of the cosmos, but its structure reappears in the semiclassical limit. The Wheeler–DeWitt equation is the most direct quantum-cosmological generalization of the time-independent Schrödinger equation, but it is a constraint, not a clock. Quantum cosmology is therefore less a finished description of cosmic evolution than a research program for understanding how time, space, and quantum probabilities emerge from a timeless quantum state of the universe.
