@@ -1,0 +1,604 @@
+THE UNIVERSE'S MOST EXPENSIVE RUBE GOLDBERG MACHINE
+
+Being a Modest Inquiry into Whether Quarks Care About Your Mood,
+Whether the Vacuum Is Secretly Conscious, and Whether Roger Penrose
+Has Been Right All Along (He Has Not, Probably, But It Is Complicated)
+
+Caption: In which it is demonstrated, to the satisfaction of no one,
+that the universe is a bureaucracy, the vacuum is a civil servant,
+the mind is a filing error, and the hard problem is the guest who
+eats everything and will not leave.
+
+
+1. A NOTE ON METHOD
+
+This essay sets out to answer, satirically, a question that has
+occupied humanity for approximately as long as humanity has had
+leisure time: do the fundamental particles of nature influence the
+human mind, and if not, why does a knighted mathematical physicist
+insist that consciousness is a window into quantum gravity?
+
+The method is simple. We shall proceed chronologically through the
+history of physics, note at each stage what is actually established,
+what is merely believed, and what is enthusiastically asserted at
+conferences by people with excellent hair. We shall then arrive at
+consciousness, where the reader will discover that the field's most
+honest position is a shrug, and that the shrug has been formalized
+into at least fourteen peer-reviewed frameworks.
+
+A warning about tone. Satire is not the same as contempt. Everything
+described here as "absurd" is absurd only in the way that all human
+knowledge is absurd when viewed from sufficient altitude: a set of
+provisional settlements, negotiated by tired people, over matters
+that will not hold still. The physicists are not fools. The
+philosophers are not charlatans. Roger Penrose is not a crank. He
+is a very serious man who made a very serious proposal that
+happens, at present, to look wrong to most people who study the
+relevant biology, and who has not retreated an inch in thirty-five
+years. There is something admirable in that, which is why this essay
+will mock him only gently, the way one mocks a favorite uncle who
+insists the moon landing was filmed.
+
+
+2. THE EQUATION THAT STARTED IT ALL
+
+In 1926, Erwin Schrödinger wrote down an equation that was, by
+common consent, a masterpiece. In its time-dependent form it reads:
+
+    i ħ ∂ψ/∂t = [-(ħ^2/2m) ∇^2 + V(r)] ψ
+
+and it explained, with almost insulting ease, the hydrogen atom,
+the chemical bond, the tunneling of particles through barriers, and
+the general fact that matter behaves like a wave until it is
+observed, at which point it behaves like a particle with the
+manners of a cat that has been caught doing something.
+
+The equation is not relativistic, contains no spin, and has no
+mechanism for creating or destroying particles. This did not
+prevent generations of physicists from using it to calculate
+everything that actually matters to human beings — how atoms bond,
+how semiconductors conduct, how lasers fire, how proteins fold. The
+STDE is the working man's quantum mechanics. It is what you use to
+build a transistor. It is not what you use to understand the
+universe, because the universe, irritatingly, is relativistic.
+
+Still, it established the essential picture: matter is waves. The
+wave is the probability amplitude, and |ψ|^2 is the chance of
+finding the thing somewhere, which is a slightly dishonest way of
+saying that the thing was never quite "somewhere" to begin with.
+Spin had to be bolted on by hand, and Pauli exclusion had to be
+imported from somewhere else, and antimatter was not even on the
+horizon. The equation was, in short, a brilliant sketch of a house
+whose foundation had not yet been dug.
+
+
+3. DIRAC AND THE ANTIMATTER EMBARRASSMENT
+
+In 1928 Paul Dirac, a man of few words and fewer mistakes, decided
+that a relativistic wave equation should be first-order in both
+time and space. The result,
+
+    (i γ^μ ∂_μ - m) ψ = 0
+
+did everything Schrödinger's equation did, relativistically, and
+handed over, for free, spin one-half, the electron's magnetic
+moment g ≈ 2, and — the awkward part — negative-energy solutions.
+
+The negative-energy solutions were the physics equivalent of
+discovering that your bank account is empty not because you spent
+the money but because the money is, in some sense, backward. Dirac
+initially proposed that the vacuum is an infinite sea of filled
+negative-energy states, and that a "hole" in this sea is a
+positively charged electron. This was a hypothesis of such
+magnificent ugliness that it could only have been right, and in a
+sense it was: the positron was found in 1932, and Dirac became
+famous, and the "sea" became an embarrassment to be replaced by
+quantum field theory, which is the physics equivalent of replacing
+a bad mortgage with a worse one that is mathematically precise.
+
+The lasting lesson is that relativity and quantum mechanics, when
+introduced to one another, produce antiparticles. Not metaphorically.
+They produce them the way a couple produces a child: inevitably, and
+with a shared responsibility that neither party fully accepts.
+
+
+4. QFT: THE BUREAUCRACY OF THE VACUUM
+
+Quantum field theory is where the story stops being about particles
+and starts being about fields. This is an important conceptual
+promotion. In QFT there is no such thing as "an electron" in the
+way Schrödinger imagined; there is a Dirac field, defined
+everywhere, whose quantized excitations we call electrons and
+positrons. There is no "photon"; there is the electromagnetic
+field, and its quanta. Gluons are quanta of the color field. The
+W and Z are quanta of the weak gauge fields. The Higgs is the
+quantum of the Higgs field, which is not optional, because the
+field is what gives mass to the W and Z and to the fermions through
+Yukawa couplings, and without it the whole edifice of the Standard
+Model would have massive W and Z bosons and massless fermions and
+would predict, roughly, that the universe is a soup.
+
+The Standard Model's gauge group is
+
+    SU(3)_C × SU(2)_L × U(1)_Y
+
+plus the Higgs sector, and its Lagrangian is a long document in
+which every term is a promise kept. QFT explains antiparticles
+(they are the same field's other excitations), creation and
+annihilation (fields can be excited and de-excited), spin-statistics
+(half-integer spin fermions obey Fermi-Dirac, integer spin bosons
+obey Bose-Einstein, and this is a theorem, not a preference), and
+renormalization (the infinities, though real, can be swept into a
+finite number of measurable parameters, which is either a triumph
+of mathematical honesty or the most successful cover-up in the
+history of science, depending on whom you ask).
+
+QFT is the framework for every confirmed fundamental interaction
+except gravity. It predicts antimatter, the weak neutral current,
+the gluon, the W and Z, and the Higgs. It has been tested to
+eleven decimal places. It is, by any reasonable standard, the most
+successful physical theory ever constructed, which is why it is
+such a shock to discover that it cannot account for consciousness,
+cannot account for dark matter, cannot account for neutrino masses
+in its minimal form, cannot account for gravity, and cannot account
+for why anything is like anything at all.
+
+The vacuum, in QFT, is not empty. It is a seething foam of virtual
+excitations, a Civil Service of the universe, filling out forms
+that almost always cancel. The Casimir effect confirms that the
+vacuum has opinions. This will become relevant later, when we
+attempt to explain why consciousness is supposed to be a property
+of fundamental physics.
+
+
+5. THE PARTICLE CENSUS
+
+The Standard Model contains twelve fermion flavors: six quarks (up,
+down, charm, strange, top, bottom) and six leptons (electron, muon,
+tau, and their three neutrinos). It contains four gauge-boson types
+(photon, gluon, Z, and W± counted as one type), and one Higgs
+scalar. By the common convention, that is seventeen fundamental
+particle types; if one insists on counting W+ and W- separately,
+eighteen. Every fermion has an antiparticle; W- is the antiparticle
+of W+; the photon, gluon, Z, and Higgs are their own antiparticles,
+or nearly so.
+
+The quarks are color-charged and confined, which means that no one
+has ever seen one in isolation and no one ever will, and yet the
+theory of them is the most precisely tested part of physics. This
+is the sort of thing that happens in particle physics and nowhere
+else: the objects are unobservable, the predictions are exact, and
+the funding is secure.
+
+There are also composite particles: hadrons (baryons like the
+proton, neutron, and Lambda, made of three quarks; mesons like the
+pion and kaon, made of a quark and an antiquark), and, since the
+2000s, confirmed exotic hadrons — tetraquarks and pentaquarks —
+which are the physics equivalent of discovering that your car
+sometimes has four wheels and sometimes has five, and that both
+work. Hundreds of hadron states are known. None of them is
+fundamental. This distinction matters enormously to physicists and
+not at all to everyone else, who persist in calling the proton "a
+particle" and the electron "a particle" as if the difference were
+a matter of taste. It is not. The proton is a committee. The
+electron is a person. The Higgs is a rumor with a mass of about
+125 GeV and a lifetime of 10^-22 seconds.
+
+Not confirmed: the graviton (spin two, hypothetical), sterile
+neutrinos, supersymmetric partners, axions, and the entire menagerie
+of dark-matter candidates. These are not part of the confirmed
+"as of date" list, and any essay that includes them as though they
+were is selling something. We shall mention them only to note that
+their absence from the confirmed census is the single most
+productive source of grant applications in modern physics.
+
+
+6. PARTICLES AND THE HUMAN BODY: YES, RADIATION; NO, MIND CONTROL
+
+Here we arrive at the empirical question, and the answer is
+refreshingly clear.
+
+A particle's effect on living tissue depends on its charge, energy,
+flux, lifetime, and interaction cross-section, and not at all on
+whether it is fundamental. A photon is fundamental and can blind
+you. A neutrino is fundamental and passes through you in numbers
+that would be comical if they were not so indifferent. A proton is
+composite and is the workhorse of radiotherapy. A Higgs boson is
+fundamental, produced only in high-energy collisions, and decays
+long before it could be said to have "arrived" anywhere.
+
+Neutrinos are the universe's least interested party. Roughly 10^14
+solar neutrinos pass through a human body every second, and the
+overwhelming majority traverse the Earth without interacting. The
+radiation dose is negligible by many orders of magnitude compared
+with ordinary background. There is no plausible mechanism connecting
+neutrino flux to cognition, mood, or awareness, and no experiment
+has reported such an effect, which has not stopped a certain genre
+of internet literature from implying otherwise.
+
+Muons from cosmic rays reach sea level and contribute a small part
+of natural background radiation. They are ionizing but their flux
+and dose are far too low to produce detectable neurological or
+cognitive effects. Cosmic-ray muons are, charmingly, used in
+muography to image large structures, which demonstrates how weakly
+they interact: the same particles that cannot be bothered to affect
+your brain can nonetheless be persuaded to X-ray a pyramid.
+
+Quarks and gluons are never free. Color confinement means they
+exist only inside hadrons. There is no beam of free quarks passing
+through a brain, and no "quark radiation" in any environment a
+person could encounter. The biological effect of quark production
+in a collider is mediated entirely by the resulting shower of
+hadrons and photons, which is a fancy way of saying that the
+universe's most fundamental ingredients cannot be served à la carte.
+
+The W and Z bosons and the Higgs boson are produced only in
+high-energy collisions and decay almost instantly into ordinary
+leptons, quarks, and photons. They cannot be stored, accumulated,
+or encountered as ambient background. There is no "Higgs radiation"
+hazard and no mechanism by which a Higgs boson could act on a
+neuron. The Higgs field, by contrast, is everywhere and is
+essential: it gives mass to quarks and charged leptons, and without
+it there would be no atoms, no chemistry, and no brain. But that is
+a precondition for the existence of matter, not an influence on
+mental states. The distinction is important. A landlord who owns
+the building is not thereby responsible for your dreams.
+
+Some particles do affect the brain, and it is worth being precise
+about how. Visible-light photons are absorbed by retinal
+photopigments and trigger vision; light also entrains circadian
+rhythms via intrinsically photosensitive retinal ganglion cells
+projecting to the suprachiasmatic nucleus, influencing sleep, mood,
+and hormone regulation. Ionizing photons and charged particles can
+damage neural tissue at sufficient doses; cranial radiotherapy can
+cause fatigue and cognitive changes. None of this amounts to
+particles influencing the mind in any special sense. It is sensory
+transduction or brain injury, fully describable in ordinary physics.
+
+The empirical verdict, then: subatomic particles, as particles, have
+little or no demonstrated influence on the mind. The particles that
+do affect the brain do so through sensory and pathological
+mechanisms, and those mechanisms are not a particle-level
+explanation of consciousness. They are a particle-level explanation
+of photons hitting rods and of X-rays breaking DNA. The mind, if it
+is anything, is a higher-level phenomenon, and the higher level is
+where the action is.
+
+
+7. THE MIND PROBLEM: A FIELD IN SEARCH OF A DEFINITION
+
+The mind is an emergent function of the brain, which is the
+respectable way of saying that we do not know how it works but we
+are confident the answer involves neurons. Emergence comes in two
+flavors. Weak emergence is the mainstream usage: a system has
+properties its parts lack, arising from organization, in principle
+derivable from the microphysics. Temperature is the standard
+example — nothing but mean molecular kinetic energy, yet
+thermodynamics is a real level of description. Strong emergence
+claims the emergent property is not even in principle reducible and
+may exert downward causation. Strong emergence is philosophically
+contested and has no accepted physical example, which has not
+prevented consciousness from being its principal candidate.
+
+The dominant research programmes are all weak-emergence programmes.
+Global workspace theory treats consciousness as the global broadcast
+of information among specialized processors. Integrated information
+theory identifies consciousness with integrated information, Φ, a
+property of causal structure, and is ambitious, formally developed,
+empirically predictive, and — in 2023 — the subject of an open
+letter signed by 124 researchers calling aspects of it
+"pseudoscience," a charge its defenders reject as political rather
+than scientific, which is exactly what one says when one's theory
+has been called pseudoscience. Higher-order theories, predictive
+processing, and attention schema theory complete the roster. They
+disagree sharply about mechanism, and they agree that the answer
+lies in neuroscience rather than in fundamental physics.
+
+They also agree, in their honest moments, that none of them
+addresses why any of this is experienced. That is the hard problem,
+and it is where the satire becomes difficult, because the hard
+problem is not funny. It is the one question in this essay that has
+resisted three decades of brilliant people with excellent hair.
+
+
+8. THE HARD PROBLEM: THE GUEST WHO EATS EVERYTHING
+
+David Chalmers named the hard problem in 1994 and has been
+apologizing for it ever since. His distinction is between the easy
+problems — discriminating stimuli, integrating information,
+focusing attention, reporting internal states, controlling behavior,
+staying awake — and the hard one: why is information processing
+accompanied by experience at all? The easy problems are called easy
+not because they are trivial but because they are functional. A
+mechanism that performs the function is an answer. The hard problem
+is not functional. It asks why the function is experienced, why
+there is something it is like to see red rather than nothing at all.
+
+The problem has older roots: Nagel's bat (1974), Jackson's Mary
+(1982), Levine's explanatory gap (1983). The structure of the gap
+is precise. Functional explanations specify a role. If
+consciousness is a role, explaining the role explains
+consciousness. If consciousness is not a role — if there is
+something additional, the fact that the role is experienced — then
+no functional explanation can reach it. The hard problem is the
+claim that experience is not exhausted by causal role.
+
+The responses are a complete taxonomy of human intellectual
+temperament. Reductive physicalists and illusionists (Dennett,
+Frankish) deny that the problem is real: consciousness is a set of
+functional capacities, and the intuition of a private inner theatre
+is a cognitive illusion, a brain representing itself as having
+something it does not have. Critics reply that this explains the
+report of experience while denying the thing that needs
+explaining. Functionalists and higher-order theorists address
+access consciousness very well and phenomenal consciousness
+disputedly. Integrated information theorists identify consciousness
+with causal structure and are accused of explaining structure
+rather than experience. Property dualists (Chalmers) hold that
+consciousness is fundamental and lawfully connected to physical
+organization. Panpsychists and Russellian monists (Strawson, Goff)
+hold that experience is everywhere at some primitive level, because
+physics describes only dispositional structure and leaves the
+intrinsic nature of matter unspecified; the objection is the
+combination problem, which is the observation that a billion tiny
+experiences do not obviously add up to one unified mind, any more
+than a billion tiny bureaucracies add up to a functioning
+government. Mysterians (McGinn) hold that the problem is real but
+permanently beyond human cognition. And Chalmers' recent focus is
+the meta-problem: why do we think there is a hard problem? That
+question, at least, is empirically tractable, because it is a
+question about cognitive science rather than metaphysics.
+
+The field has not converged, for three structural reasons. The data
+are first-personal. The positions disagree about what would count
+as a solution. And the problem is entangled with metaphysics. The
+result is a discipline in which the most honest position is a
+shrug, and the shrug has been formalized into at least fourteen
+peer-reviewed frameworks, each with a diagram, each with a
+promising young researcher, each with a grant number.
+
+
+9. PENROSE'S PROPOSAL: THE PHYSICIST WHO WANDERED INTO A
+NEUROBIOLOGY CONFERENCE
+
+Roger Penrose arrived at consciousness from mathematics, not
+neuroscience, and this explains a great deal about the reception of
+his work. His argument, developed in The Emperor's New Mind (1989)
+and Shadows of the Mind (1994), runs roughly as follows.
+
+Human mathematical understanding is not algorithmic. For any formal
+system we can specify, we can see the truth of statements the
+system cannot prove — a Gödelian insight that, Penrose claims,
+shows the mathematician's understanding exceeds any computable
+procedure. Therefore human consciousness involves non-computable
+processes. Standard quantum mechanics and standard neuroscience are
+computable. Therefore consciousness must involve physics beyond
+them. The candidate is a theory of quantum gravity in which
+wavefunction collapse is neither random nor unitary but an
+objective, non-computable process. Penrose calls it objective
+reduction, or OR: a superposition becomes gravitationally unstable
+when the gravitational self-energy of the mass distribution in
+superposition reaches a threshold, and the state reduces on a
+timescale of roughly ħ divided by that self-energy. Consciousness
+is identified with these OR events when they are orchestrated in
+biologically suitable structures — hence Orch OR with Hameroff —
+namely microtubules inside neurons, with tubulin dimers as quantum
+units, coordinated by microtubule-associated proteins and gamma
+oscillations around 40 Hz. Anesthetic binding to tubulin is cited
+as supporting evidence. The timescale, for a lattice of about
+10^10 tubulins, is roughly 25 milliseconds, comparable to gamma
+periods.
+
+The claim is bold and elegant. It also makes consciousness a
+feature of fundamental physics rather than a late arrival in
+evolution: OR events are happening throughout nature wherever
+suitable superpositions occur, and biology may have evolved to
+orchestrate them. Penrose has said consciousness is a window into
+quantum gravity — that the same physics which resolves the
+measurement problem and the arrow of time underlies experience.
+
+The objections are substantial and worth stating with the respect
+they deserve. Decoherence: Max Tegmark estimated in 2000 that
+microtubule superpositions decohere in about 10^-13 seconds, far
+too fast for the 25 milliseconds Orch OR requires; Hameroff and
+Penrose reply that the relevant degrees of freedom are screened or
+isolated, but the objection has not been decisively resolved, and
+"the world's shortest promising relationship" remains the most
+polite description available. The Gödelian premise: Feferman,
+Putnam, Chalmers and others argue that the argument conflates "not
+provable in a given formal system" with "not computable," and that
+human mathematicians are fallible and algorithmic in practice. No
+direct evidence: proposed tests — quantum coherence in microtubules,
+anesthetic effects on tubulin, gamma synchronization — have not
+produced consensus evidence, and recent experiments reporting
+long-lived optical effects in microtubules are not the claimed
+quantum computational states. And finally, Orch OR does not solve
+the hard problem; it relocates it. If consciousness is identified
+with OR events, one must still say why those events are experienced,
+and Penrose and Hameroff's suggestion of proto-consciousness at the
+Planck scale is a postulate in the panprotopsychist family, carrying
+the same combination problem.
+
+It is worth noting that the gravitational-collapse part of Penrose's
+proposal — the Diósi-Penrose model — is a legitimate, testable
+proposal in its own right, independent of consciousness, and
+experiments have constrained its parameters. Most physicists accept
+the gravitational-collapse idea as worth testing. Penrose's
+distinctive extra step is attaching consciousness to it, and that
+step is unsupported by current evidence. This is the difference
+between a physicist and a genius: the physicist says "here is a
+testable model"; the genius says "here is a testable model, and
+also the mind is inside it." Both are valuable. Only one is
+currently funded.
+
+
+10. QUANTUM COSMOLOGY: THE UNIVERSE'S AUTOBIOGRAPHY WRITTEN
+WITHOUT AN AUTHOR
+
+Quantum cosmology is the application of quantum theory to the
+universe as a whole: the wavefunction of the universe, the
+Wheeler-DeWitt equation, the Hartle-Hawking no-boundary proposal,
+Vilenkin's tunnelling proposal, loop quantum cosmology, the string
+landscape. It is speculative because it presupposes a quantum
+gravity framework, and it faces the problem of time — the
+Wheeler-DeWitt equation has no external time parameter, which means
+the universe's wavefunction describes a universe without a "now"
+— and the probability problem, which is how to extract probabilities
+from a wavefunction of the universe with no external observer.
+
+The observer problem, in ordinary quantum mechanics, is already a
+scandal: von Neumann's chain, Wigner's friend, the Copenhagen
+appeal to measurement. In quantum cosmology it becomes acute,
+because there is no external observer of the universe. The
+respectable responses do not require consciousness. Decoherence
+treats the "observer" as any physical system interacting with the
+environment. QBism treats quantum probabilities as subjective
+degrees of belief of agents, which is agent-centered but does not
+require phenomenal consciousness. Relational quantum mechanics makes
+states relative to physical systems, again without consciousness.
+
+Beyond that, the connections are speculative. Wheeler's
+participatory universe and "it from bit" proposed that the universe
+requires observers to be actualized — a cosmological version of the
+measurement problem, from a man who also worked on quantum gravity.
+Anthropic reasoning uses the existence of observers to constrain
+cosmological parameters, especially the cosmological constant; that
+is observer-selection, not consciousness. Boltzmann brains are a
+quantum cosmology worry: in a vast or eternal universe, freak
+fluctuations producing isolated observers might dominate over
+evolved observers, which is a problem about observers' existence,
+not about experience. Don Page's "sensible quantum mechanics" tried
+to derive Born probabilities from a framework of "mindless
+sensoria" — awareness associated with each conscious experience —
+which is a rare attempt to link quantum cosmological probability
+directly to consciousness, and is a minority program, and is
+described by its supporters as "sensible" and by its critics as
+"the least sensible thing Page ever wrote."
+
+None of this shows that consciousness is needed for quantum
+cosmology. The dominant view is that the observer is a decohered
+physical subsystem, and consciousness is not doing explanatory
+work. The honest verdict: quantum gravity and quantum cosmology are
+tightly related and unresolved together; quantum gravity and
+consciousness are related only through Penrose's contested
+proposal; quantum cosmology and consciousness are related mostly
+through the measurement problem and anthropic selection, neither of
+which requires consciousness.
+
+
+11. THE GRAND SYNTHESIS: QUANTUM GRAVITY OF THE GAPS
+
+We are now in a position to assemble the whole absurd edifice into
+a single sentence, which is the ambition of every satirical essay
+and the fate of most of them.
+
+The sentence is this: particles do not influence the mind; neural
+organization explains function; the hard problem asks why function
+is experienced; Penrose answers that known physics is incomplete and
+proposes new physics with proto-experiential character; that
+proposal is contested empirically and philosophically; and the
+cosmological version — that the universe's initial condition, its
+arrow of time, and its observers are all tied to the same missing
+theory — is a research program, not a result.
+
+The general caution is that combining two unsolved problems does
+not solve either. This is the fallacy of quantum gravity of the
+gaps, and it is a real risk. Consciousness is unexplained. Quantum
+gravity is unexplained. Therefore, runs the temptation, they must
+explain each other. Penrose's proposal is the most serious version
+of that temptation, and it deserves to be stated accurately: he
+does not claim that particles influence the mind. He claims that
+the physics of the mind may require the physics of quantum gravity,
+and that consciousness is a clue to it. That is a claim about the
+incompleteness of physics, not about particle flux, and it is
+different in kind from every other proposal surveyed here. It is
+also unproven. Both things are true.
+
+The field's condition, honestly summarized, is this. Quantum
+gravity has no confirmed formulation. Quantum cosmology has no
+consensus on its foundational problems. Consciousness science has
+correlates without a theory of experience, and a hard problem whose
+reality is itself disputed. The three fields meet at a point that
+is, at present, entirely speculative, and the speculation is
+interesting enough that serious people pursue it, and disciplined
+enough that serious people criticize it, and both groups are
+performing a service.
+
+The alternative — that the mind is nothing but neural computation,
+and that the hard problem is a confusion, and that quantum gravity
+is irrelevant to all of it — is a coherent position, defended by
+serious people, and it may be right. It has the advantage of
+requiring nothing new. It has the disadvantage of leaving the one
+thing we know most directly — that there is something it is like to
+be us — as an unexplained brute fact. The alternative — that
+experience is fundamental, that physics describes only structure,
+that the intrinsic nature of matter is experiential — is also
+coherent, also defended, also possibly right, and has the
+disadvantage of a combination problem and the advantage of not
+pretending that a shrug is an answer.
+
+Between these poles sits the working scientist, who mostly studies
+correlates, and who mostly avoids the question, and who is mostly
+right to do so, because correlates are tractable and the hard
+problem is not. This is not cowardice. It is the ordinary division
+of labor by which knowledge advances: some people measure, some
+people speculate, and a few people — Penrose is one — do both, and
+get criticized for both, and are correct about enough of it to be
+worth the trouble.
+
+
+12. A HUMBLE ADMISSION
+
+This essay promised to explain, satirically, whether subatomic
+particles influence the human mind and what Penrose's theory adds.
+It has delivered the following: the particles do not influence the
+mind; the field cannot yet say what does; Penrose says the answer
+is not in the particles but in a physics we do not have; and the
+universe, which has been running for 13.8 billion years without
+consulting any of us, continues to decline to comment.
+
+The satire was aimed at the field's tendency to confuse function
+with experience, correlation with constitution, and enthusiasm with
+evidence. It was not aimed at the people, who are doing what they
+can with the tools available, and who have produced, in the last
+century, the most precise theory in the history of thought and the
+most honest admission of ignorance in the history of thought, which
+is a combination that no other enterprise can match.
+
+There is, in the end, something comic about the whole situation.
+Seventeen fundamental particle types. A vacuum that fills out
+forms. A census of quarks that no one has ever seen. An equation
+that predicts everything except why it is like something to be the
+thing that is predicted. A knighted mathematician who noticed that
+the mathematics of the universe is not computable and concluded
+that the mind must be made of the missing physics. A community of
+neuroscientists who measure the brain to eleven decimal places and
+cannot say why it is lit from within. And an essayist, at the end
+of all this, writing a sentence that will be read by no one and
+that will solve nothing.
+
+The consolation is that the sentence is at least accurate. The mind
+is not made of neutrinos. The hard problem is not a puzzle awaiting
+a measurement. Penrose's proposal is not established. And the
+universe, whatever else it is, is not a bureaucracy — though it has
+been described as one by everyone who has ever tried to get funding
+for a quantum gravity experiment.
+
+What remains, then, is the oldest of all scientific virtues:
+patience. The hard problem has survived three decades of
+neuroscience without being solved or abandoned. Quantum gravity has
+survived five decades of string theory without being confirmed or
+falsified. The relation between them has survived thirty-five years
+of Penrose without being demonstrated or dismissed. Something is
+being learned, slowly, at a rate that would be discouraging if one
+did not recall that the alternative is not knowing at all. And the
+question of whether the universe is conscious, or the vacuum is
+aware, or the mind is quantum gravity, remains what it has always
+been: a question, asked by a temporary arrangement of quarks, in a
+universe that does not owe it an answer but has so far been
+generous enough to permit the asking.
+
+Which is, when you think about it, more than a neutrino has ever
+done for anyone.
+
+- END -
