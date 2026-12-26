@@ -1,0 +1,35 @@
+Assuming STDE means the time-dependent Schrödinger equation, the evolution runs from non relativistic quantum wave mechanics to the relativistic Dirac equation, then to quantum field theory (QFT), and finally to the Standard Model. The central shift is from “particle wavefunctions” to “quantized fields,” where particles are excitations of fields.
+
+1. From STDE to Dirac to QFT
+
+The Schrödinger time-dependent equation, introduced in 1926, is written as
+
+i ħ ∂ψ/∂t = [-(ħ^2/2m) ∇^2 + V(r)] ψ
+
+It describes slow, nonrelativistic matter waves. It established wave–particle duality for matter, the probability amplitude ψ with Born’s |ψ|^2 interpretation, quantized energy levels, the hydrogen atom, tunneling, and many other nonrelativistic phenomena. Its limitations are important: it is not Lorentz invariant, it has no built-in spin, and it cannot describe particle creation, annihilation, or antimatter. Spin and Pauli exclusion had to be added separately.
+
+The Dirac equation, introduced in 1928, was an attempt to write a relativistic wave equation first-order in time and space. In natural units it is
+
+(i γ^μ ∂_μ - m) ψ = 0
+
+and with ħ and c restored the factors are inserted accordingly. It describes spin-1/2 fermions and naturally gives spin 1/2, the electron magnetic moment g ≈ 2, negative-energy solutions, and the prediction of the positron and antimatter, confirmed in 1932. The negative-energy problem was not merely a bug; it pointed toward a many-particle relativistic theory. Dirac’s hole theory was a stepping stone toward QFT.
+
+QFT quantizes fields rather than single-particle wavefunctions. The Dirac field ψ(x) becomes an operator that creates and annihilates electrons and positrons. The photon becomes the quantum of the electromagnetic field, gluons become quanta of the color field, W and Z become quanta of the weak gauge fields, and the Higgs boson becomes the quantum of the Higgs field. QFT explains antiparticles, particle creation and annihilation, spin-statistics, gauge interactions, renormalization, and precision predictions. Half-integer-spin fermions obey Fermi–Dirac statistics, while integer-spin bosons obey Bose–Einstein statistics.
+
+The Standard Model is a QFT with gauge group SU(3)_C × SU(2)_L × U(1)_Y plus the Higgs sector. Its Lagrangian contains Dirac fermion terms, Yang–Mills gauge terms, Higgs kinetic and potential terms, and Yukawa couplings. The Higgs mechanism gives masses to W and Z and to fermions. QFT is the framework for all confirmed fundamental interactions except gravity. It predicts antimatter, weak neutral currents, gluons, W and Z bosons, and the Higgs boson. It is not complete: there is no quantum gravity, no confirmed dark-matter particle, neutrino masses require physics beyond the minimal Standard Model, and hierarchy and dark-energy problems remain.
+
+2. Classification of subatomic particles as confirmed today
+
+The fundamental fermions of the Standard Model have spin 1/2 and obey Dirac-type equations and Fermi–Dirac statistics. They are the six quarks u, d, c, s, t, and b, which are color-charged, have fractional electric charge, and are confined into hadrons; the three charged leptons e, μ, and τ, each with electric charge -1; and the three neutrinos ν_e, ν_μ, and ν_τ, which are neutral and have tiny masses inferred from oscillations, although the mass mechanism is not the Standard Model Higgs alone.
+
+The fundamental bosons are the force carriers and the Higgs. The photon γ is a massless spin-1 boson and the quantum of electromagnetism. The gluon g is a massless spin-1 color boson with eight color states and mediates the strong force. The W+, W-, and Z^0 are spin-1 weak bosons and are massive through the Higgs mechanism. The Higgs boson H^0 is a spin-0 scalar boson responsible for mass generation; it was confirmed in 2012 and has mass about 125 GeV.
+
+Under the common counting convention, there are 12 fermion flavors, four gauge-boson types (photon, gluon, Z, and W± counted as one type), and the Higgs, giving 17 fundamental particle types. If W+ and W- are counted separately, the count is 18. Each fermion has an antiparticle, and W- is the antiparticle of W+. The graviton, sterile neutrinos, supersymmetric partners, axions, and similar particles are not confirmed as fundamental and are therefore not part of the confirmed “as of date” list.
+
+Composite subatomic particles include hadrons, which are baryons such as the proton, neutron, and Λ made of three quarks, and mesons such as the pion and kaon made of a quark and an antiquark. Confirmed exotic hadrons such as tetraquarks and pentaquarks also exist. Nuclei and atoms are composites of protons, neutrons, and electrons. Hundreds of hadron states are known, but they are not fundamental.
+
+3. How these particles obey the equations
+
+Slow massive matter and composites are described by the STDE as a nonrelativistic limit. This covers atoms, nuclei, chemical binding, and effective many-body wavefunctions; fermions use antisymmetric Slater determinants, while bosons use symmetric wavefunctions. The electron, muon, tau, and quarks obey the Dirac equation inside QFT: they are spin-1/2 Dirac spinors, have antiparticles, and quarks also carry color and obey QCD. Neutrinos are described by a Dirac or Majorana QFT extension; the minimal Standard Model originally treated them as massless, while oscillations imply tiny masses, and their exact nature is unknown. The photon is the quantum of the U(1) gauge field and Maxwell theory, a massless spin-1 boson. Gluons are quanta of SU(3) Yang–Mills QCD, massless spin-1 color bosons that self-interact; confinement means only color singlets are observed. W± and Z are electroweak gauge fields coupled to the Higgs, massive spin-1 bosons that acquire mass through electroweak symmetry breaking. The Higgs boson is a spin-0 excitation of the Higgs field, not a Dirac fermion; it obeys a Klein–Gordon-type field equation with Higgs interactions and couples to masses and gauge bosons. Protons, neutrons, and pions are described by effective QCD and by nonrelativistic Schrödinger or Dirac equations for composites; baryons are fermions, mesons are bosons, and their internal quarks obey QCD.
+
+Thus the STDE is an effective nonrelativistic equation, not the final fundamental equation. The Dirac equation is the relativistic single-fermion equation, but QFT is required for consistency with antiparticles and multiparticle physics. In QFT, all fundamental particles are quanta of fields: fermions from Dirac fields, gauge bosons from Yang–Mills fields, and the Higgs from a scalar doublet. The Higgs boson itself is a spin-0 scalar excitation, not a Dirac fermion; it obeys a Klein–Gordon-type field equation with Higgs interactions.
