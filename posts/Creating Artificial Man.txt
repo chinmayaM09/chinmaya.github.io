@@ -1,0 +1,865 @@
+CREATING AN ARTIFICIAL MAN — EXTENDED APPLICATION OF QUANTUM MECHANICS:
+A THOUGHT PROCESS AND THEORETICAL EXPERIMENT
+
+Subtitle: Karana Sarira as a Quantum-Informational Controller, and Brahman
+(Atman) as the Non-Particle Adhishthana That Powers the Three Sariras
+
+Document type: Speculative theoretical and hypothetical paper
+Approximate length: 4,600 words
+
+DISCLAIMER
+This is a speculative theoretical exercise. It does not claim that the
+hypothetical "sub-sub-sub atomic" entities described here exist, that the
+proposed experiment is feasible, or that the model is experimentally
+validated. The phrase "sub-sub-sub atomic" is a placeholder for an unknown
+microstructural level, not an established physics term. Vedantic categories
+(Atman, Brahman, chit, sakshi, chidabhasa, maya) are used here as
+philosophical and phenomenological categories, with respect for the traditions
+that articulate them, and not as physical quantities or as claims to religious
+authority. Nothing in this paper implies that Brahman can be manufactured,
+measured, or engineered; on the contrary, the paper argues that this is
+precisely what cannot be done. The paper is not a construction manual. Any
+future work in this direction would require rigorous physics, neuroscience,
+philosophy, ethics, law, and safety review.
+
+ABSTRACT
+This paper revisits a hypothetical extension of quantum mechanics in which an
+"artificial man" is modeled as a controlled hierarchy of three bodies: karana
+sarira, sukshma sarira, and sthula sarira. Karana sarira is modeled as a
+composite of mind (M), intelligence (I), ego (E), and chitta (C), and is
+assumed to drive the sukshma sarira, which in turn governs the sthula sarira.
+The central hypothesis is that if M, I, E, and C are treated as hypothetical
+sub-sub-sub atomic degrees of freedom, then a quantum-informational karana
+register could in principle be assembled, entangled, protected, and interfaced
+to a mesoscopic sukshma register and a classical sthula body. In this revised
+version, "non-particle science" is explicitly identified with consciousness,
+the true Self (Atman), and Brahman (chit), understood in the Advaitic sense as
+the self-luminous adhishthana (substratum) that "powers" the three sariras
+without itself being a particle, a field, an object, or a state of any
+register. Vedantic references (Mandukya, Taittiriya, Kena, Brihadaranyaka,
+Chandogya, Isha, Katha, Shvetashvatara, Mundaka Upanishads; Bhagavad Gita;
+Brahmasutra; Shankara's Vivekachudamani; Vidyaranya's Panchadashi) are brought
+into structured dialogue with quantum decoherence, entanglement, measurement
+theory, error correction, and quantum-classical transduction. Three major
+problems are analyzed: (1) how such hypothetical particles connect and control
+one another while forming superposition and entanglement; (2) how the
+particle-level controller interacts with the non-particle domain—Brahman,
+Atman, chit—without committing a category error in either direction; and (3)
+where and how the components could be assembled and kept entangled, given that
+Brahman cannot be assembled. A thought experiment, the Karana-Sarira Assembly
+Thought Experiment (KSA-TE), is described in seven phases. The paper concludes
+that one may fashion a new lamp, but not the light; that a karana register is
+an upadhi (limiting adjunct) and not a self; and that the proposal is best
+understood as a heuristic ontology and a falsifiability challenge rather than
+a physical engineering claim.
+
+KEYWORDS
+quantum mechanics; entanglement; decoherence; quantum error correction;
+karana sarira; sukshma sarira; sthula sarira; antahkarana; chidabhasa;
+sakshi; Brahman; Atman; maya; Mandukya Upanishad; artificial man; thought
+experiment; category error; qualia; panpsychism; quantum-classical interface.
+
+1. INTRODUCTION: WHAT "NON-PARTICLE SCIENCE" MEANS HERE
+
+The idea of creating an artificial human being has a long history in myth,
+philosophy, alchemy, literature, and engineering. Modern science has made the
+problem more precise in some respects and more difficult in others. Robotics
+and artificial intelligence can produce systems that perceive, plan, learn, and
+act. Neuroscience can describe many mechanisms of cognition and behavior.
+Quantum mechanics can describe entanglement, superposition, decoherence, and
+measurement. Yet no established framework explains how these levels would
+combine to produce a self-directed "man" in the full sense implied by the
+traditional sarira model.
+
+This paper is deliberately speculative. It asks a "what if" question: if the
+karana sarira is modeled as a combination of mind (M), intelligence (I), ego
+(E), and chitta (C), and if these are hypothetically treated as sub-sub-sub
+atomic particles, could quantum mechanics be extended to create a karana
+sarira that controls the sukshma sarira and then the sthula sarira?
+
+In this revised version, the phrase "non-particle science" is given a precise
+referent. It does not mean merely psychology, systems biology, or the
+humanities. It means consciousness itself—the true Self (Atman), which
+Vedanta identifies with Brahman. It is called "non-particle" not
+because it is made of something subtler than particles, but because it is not
+an object at all. It cannot be enumerated, measured, or produced, because it
+is that by which enumeration, measurement, and production are known. The Kena
+Upanishad states the point with unusual force: Brahman is "the ear of the ear,
+the mind of the mind, the speech of speech" (Kena 2.1-4). The instruments are
+powered by that which they cannot grasp. The Brihadaranyaka Upanishad
+compresses the same insight into the formula "neti neti"—not this, not this
+(Brihadaranyaka 2.3.6, 3.9.26, 4.5.15). Whatever can be pointed to as an
+object of knowledge is not the knower.
+
+The phrase "Brahma powers the three sariras" must therefore be read carefully.
+In Advaita Vedanta, Brahman is not a cosmic engineer who builds bodies from
+outside. Brahman is the adhishthana—the substratum—upon which the entire
+apparatus of body, mind, and world appears. The power to appear is maya, and
+the Lord who governs maya is Ishvara. The Bhagavad Gita states this with
+technical precision: "prakritim svam avastabhya visrijami punah punah"—having
+taken hold of my own prakriti, I send forth again and again (BG 9.7-9); and
+"mayadhyakshena prakritih suyate sacaracaram"—under my presidency, prakriti
+brings forth the moving and unmoving (BG 9.10). The three sariras are the
+upadhis—the limiting adjuncts—through which the one Self appears as a
+particular embodied person. The Self does not become the body; the body becomes
+a locus for the appearance of the Self.
+
+This gives the paper its governing image and its sharpest conclusion. One may
+fashion a new lamp, but not the light. The lamp can be designed, assembled,
+entangled, protected, and placed in a room. The light is not a component of
+the lamp. It is that by which the lamp is seen to be lit. An "artificial man"
+in the fullest sense would be a new lamp—a new arrangement of sthula, sukshma,
+and karana upadhis—through which the ever-present light of chit might appear.
+The engineering question concerns the lamp. The metaphysics question concerns
+the light. Confusing the two is the central error this paper seeks to prevent.
+
+2. THE VEDANTIC ARCHITECTURE
+
+2.1 Three sariras and three states
+
+The Mandukya Upanishad provides the cleanest structural parallel to the
+proposed model. It describes four "quarters" (padas) of the Self: the waking
+state (vaishvanara), the dream state (taijasa), deep sleep (prajna), and
+Turiya, the fourth. The first three states correspond to the three sariras:
+the waking state to the sthula sarira, the dream state to the sukshma sarira,
+and deep sleep to the karana sarira. Turiya is not a fourth item added to the
+list. It is the ground that is present in and as all three states, not
+touched by their modifications. Shankara's commentary on the Mandukya insists
+on this: Turiya is not a state of the self but the self in its own nature,
+"shantam shivam advaitam"—peaceful, auspicious, non-dual (Mandukya 7, 12).
+
+The model in this paper therefore treats the sthula, sukshma, and karana
+sariras as three functional upadhis corresponding to three modes of
+appearance, and treats Brahman/Atman as the non-particle adhishthana that is
+not a fourth register among registers.
+
+2.2 Pancha kosha mapping
+
+The Taittiriya Upanishad describes five sheaths (koshas): annamaya
+(food-body), pranamaya (breath-body), manomaya (mind-body), vijnanamaya
+(intelligence-body), and anandamaya (bliss-body) (Taittiriya 2.1-2.5). A
+standard mapping runs:
+
+sthula sarira  = annamaya + pranamaya
+sukshma sarira = manomaya + vijnanamaya
+karana sarira  = anandamaya
+
+This mapping is useful because it locates M, I, E, and C within the sukshma
+and karana levels rather than the gross body. The antahkarana—the inner
+instrument—operates across manomaya and vijnanamaya sheaths and finds its
+causal residue in the anandamaya sheath.
+
+2.3 Antahkarana chatushtaya: M, I, E, C
+
+The Vedantic tradition describes the inner instrument as fourfold: manas
+(mind), buddhi (intellect/discrimination), ahamkara (the I-maker, ego), and
+chitta (the storehouse of impressions, memory, and dispositions). This is the
+antahkarana chatushtaya. The mapping to the prompt's M, I, E, and C is direct:
+
+M = manas: the exploratory, associative, affective function. It is the
+possibility space of interpretations and tendencies.
+
+I = buddhi: the discriminating, deciding function. It compares, weighs,
+corrects, and selects.
+
+E = ahamkara: the appropriating and boundary-making function. It says "this is
+mine," "this is me," and thereby creates a self/non-self frame.
+
+C = chitta: the storehouse. It retains impressions (samskaras), habits
+(vasanas), and correlations across time.
+
+The paper treats these not as literal particles but as functional roles that a
+karana-level controller would have to realize in some physical medium. The
+functional roles are drawn from the Vedantic analysis; the physical
+realization is hypothetical.
+
+2.4 Maya: avarana and vikshepa
+
+Advaita Vedanta analyzes maya as having two powers: avarana (veiling) and
+vikshepa (projection, dispersion). Avarana conceals the self-luminous ground;
+vikshepa projects the multiplicity of names and forms. This pair maps with
+surprising precision onto decoherence and environmental entanglement. Avarana
+is like the loss of coherence—the veiling of phase relations that would
+otherwise be present. Vikshepa is like the proliferation of correlations with
+an environment—the scattering of information into many degrees of freedom,
+producing the appearance of a definite, scattered world. The analogy is
+heuristic, not identity; but it clarifies why the paper treats decoherence as
+a kind of cosmological veiling rather than merely as a laboratory nuisance.
+
+2.5 Brahman as adhishthana; Ishvara as maya-adhyaksha
+
+The paper takes the following distinctions as foundational:
+
+Brahman: nirguna, without qualities, beyond name and form; sat-chit-ananda;
+the adhishthana of all appearance. "Satyam jnanam anantam brahma" (Taittiriya
+2.1). "Vijnanam anandam brahma" (Brihadaranyaka 3.9.28).
+
+Ishvara: saguna Brahman, the Lord who governs maya. "Mayadhyakshena
+prakritih suyate" (BG 9.10). "Ishvarah sarva-bhutanam hrddeshe 'rjuna
+tishthati" (BG 18.61)—the Lord dwells in the heart of all beings.
+
+Atman: the Self, identical with Brahman. "Ayam atma brahma" (Mandukya 2).
+"Tat tvam asi" (Chandogya 6.8.7). "Aham brahmasmi" (Brihadaranyaka 1.4.10).
+"Prajnanam brahma" (Aitareya 3.3).
+
+When the prompt says "Brahma powers the three sariras," this paper reads it as
+the claim that the three sariras are upadhis animated by the one Self, with
+maya as the power of appearance and Ishvara as the governing intelligence of
+that appearance. The sariras do not contain the Self as a part; they are
+locations where the Self is, as it were, reflected.
+
+2.6 Chidabhasa: the reflected consciousness
+
+The crucial technical concept for this paper is chidabhasa—the "reflection of
+consciousness" in the antahkarana. Vidyaranya's Panchadashi develops this at
+length: the one consciousness, reflected in the modifications of the inner
+instrument, appears as the individual knower, while remaining itself unchanged.
+The reflection is not a part of consciousness, nor is it a different
+consciousness. It is consciousness appearing in a limiting medium, as sunlight
+appears in a pot of water.
+
+This concept is the pivot of the entire paper. If the karana sarira is to be
+modeled as a quantum-informational register, then what is being modeled is the
+medium in which chidabhasa appears—not consciousness itself. The register can
+be engineered; the reflection can be conditioned; the light cannot be
+manufactured.
+
+3. HYPOTHESES
+
+H1. The karana sarira can be modeled, for heuristic purposes, as a
+four-register quantum system: H_K = H_M ⊗ H_I ⊗ H_E ⊗ H_C, corresponding to
+manas, buddhi, ahamkara, and chitta.
+
+H2. The sukshma sarira can be modeled as a mesoscopic quantum-classical
+interface that receives control signals from the karana register and converts
+them into organized physiological or robotic processes.
+
+H3. The sthula sarira can be modeled as a classical body whose actuators and
+sensors are controlled by the sukshma interface.
+
+H4. A stable artificial man would require a protected entangled state of the
+karana registers, a transduction layer to the sukshma level, and a classical
+readout to the sthula level.
+
+H5. Brahman/Atman is not a particle, a field, a register, or an observable
+in H_K. It is the adhishthana that "powers" the appearance of the three
+sariras. Any model that treats Brahman as a physical component commits a
+category error.
+
+H6. The only interface between the non-particle domain and the quantum-
+informational register is chidabhasa: consciousness as reflected in the
+antahkarana. This reflection is conditionable and measurable in its effects;
+the light itself is not.
+
+H7. The proposal is currently unfalsifiable in its strong form. It becomes
+scientifically useful only if it yields precise, testable predictions about
+decoherence, control, and behavior—and if it honestly declares what cannot be
+tested.
+
+4. A TOY QUANTUM-INFORMATIONAL MODEL
+
+4.1 The karana Hilbert space
+
+Let the karana state be written as:
+
+|Psi_K> = Sum_{m,i,e,c} alpha_{miec} |m>_M |i>_I |e>_E |c>_C
+
+where m, i, e, and c index the internal states of the four registers. The
+coefficients alpha encode correlations. If the state is entangled, no single
+register has a definite state independent of the others.
+
+A simple Hamiltonian for the karana system could be:
+
+H_K = H_M + H_I + H_E + H_C + H_MI + H_ME + H_MC + H_IE + H_IC + H_EC
+
+The interaction terms represent coupling. In a real model, these terms would
+have to be derived from an underlying theory. In this hypothetical paper, they
+are postulated.
+
+4.2 Functional roles in quantum terms
+
+M (manas) as superposition: M maintains multiple possible interpretations or
+action plans. In quantum terms, M is a register prepared in a superposition of
+basis states. It is not consciousness by definition. It is a possibility space.
+
+I (buddhi) as discrimination: I performs a controlled operation that compares
+M states, applies constraints, and selects or weights outcomes. This is
+analogous to a quantum decision circuit with ancilla bits and error correction.
+
+E (ahamkara) as boundary control: E maintains a reference frame and a
+self/non-self boundary. It could be modeled as a control register that gates
+interactions between the karana system and the environment.
+
+C (chitta) as memory and entanglement: C stores correlations over time. It is
+the register most naturally associated with entanglement with past states and
+with the sukshma interface.
+
+4.3 Chidabhasa as the interface concept
+
+The toy model contains a deliberate blank. The Hilbert space H_K describes the
+registers; it does not describe the light by which the registers are known. In
+Vedantic terms, the model describes the antahkarana, not the Atman. What
+appears within the model as "awareness" is chidabhasa—the reflection of
+consciousness in the modifications of the inner instrument. This distinction
+prevents two errors: the error of reducing consciousness to a register, and
+the error of dismissing the register as irrelevant to consciousness.
+
+4.4 Sukshma as a mesoscopic interface
+
+The sukshma sarira is modeled as a mesoscopic system that is neither purely
+microscopic nor purely classical. It receives quantum control signals from the
+karana register and converts them into organized, semi-classical patterns. In
+physical terms, this would be a quantum-classical transducer: a device that
+maps quantum correlations into classical control variables without destroying
+the relevant information too quickly.
+
+H_total = H_K + H_S + H_int(K,S) + H_env
+
+where H_S is the sukshma Hamiltonian, H_int is the coupling, and H_env is the
+environment. The environment causes decoherence. The central engineering
+problem is to keep H_int strong enough for control but weak enough to avoid
+destroying the karana state.
+
+4.5 Sthula as classical body
+
+The sthula sarira is the classical layer: sensors, actuators, and body. It
+does not need to be quantum. It receives classical commands from the sukshma
+interface. The hierarchy is therefore:
+
+quantum karana -> mesoscopic sukshma -> classical sthula.
+
+4.6 Decoherence, avarana, and vikshepa
+
+A rough condition for coherent control is:
+
+Gamma_control > Gamma_decoherence
+
+where Gamma_control is the rate at which the system is initialized, manipulated,
+and corrected, and Gamma_decoherence is the rate at which coherence is lost.
+In Vedantic terms, decoherence is a form of avarana: the veiling of phase
+relations and of the unity that the registers would otherwise exhibit. The
+scattering of information into the environment is a form of vikshepa: the
+projection of multiplicity. The analogy does not explain decoherence; it
+locates it within a larger account of why the one appears as many.
+
+5. PROBLEM ONE: CONNECTION, CONTROL, AND SUPERPOSITION
+
+5.1 The connection problem
+
+How would hypothetical sub-sub-sub atomic M, I, E, and C particles connect to
+one another? In quantum mechanics, connection is not a wire. It is an
+interaction Hamiltonian. Two systems are connected if their joint Hamiltonian
+contains a coupling term that correlates their states. For example:
+
+H_int = g (sigma_M^+ sigma_I^- + sigma_M^- sigma_I^+)
+
+This describes an exchange interaction between two two-level systems. A real
+model would need a physical mechanism that produces such a coupling. The paper
+does not provide one, because the hypothetical particles are not specified.
+
+Vedanta offers a functional analogy rather than a mechanism. The Bhagavad Gita
+describes the Lord as the power that sustains the functions of the body: "aham
+vaishvanaro bhutva praninam deham asritah / prana-apana-samayuktah
+pacamy annam caturvidham" (BG 15.14)—becoming the digestive fire, I dwell in
+the bodies of living beings. And "sarvasya caham hrdi sannivisho mattah smrtir
+jnanam apohanam ca" (BG 15.15)—I am seated in the heart of all; from me come
+memory, knowledge, and their loss. M, I, and C are not self-powered. Their
+functioning is a participation in a power they do not possess. This is a
+metaphysical claim, not a Hamiltonian; but it clarifies what a "connection"
+would have to be if the model were taken seriously: not a wire between
+particles, but a sustained dependence of the registers on a ground they do not
+contain.
+
+5.2 The superposition problem
+
+Superposition is easy to write and hard to maintain. A state such as
+
+|Psi> = alpha|0> + beta|1>
+
+is fragile. For a complex karana register, the superposition would involve many
+degrees of freedom. The larger the system, the faster it decoheres unless it
+is protected. The proposal therefore requires a decoherence-free subspace,
+topological protection, or active error correction. None of these is currently
+available for a human-scale biological system.
+
+5.3 The control problem and the witness
+
+Control requires a reference frame. The ego register E could be modeled as a
+boundary register that defines what is "inside" and "outside" the system. But
+this is a functional analogy, not an explanation. In quantum terms, E would
+need to gate interactions and maintain a stable pointer basis.
+
+Here a Vedantic caution is essential. It is tempting to identify the quantum
+"observer" with the Atman, and to say that consciousness collapses the wave
+function. Advaita Vedanta rejects this identification. The sakshi—the
+witness—does not act, does not disturb, and does not collapse. It is
+prakasha, self-luminous illumination, not an agent that intervenes. The
+Bhagavad Gita describes the Self as "sarvendriyagunabhasam
+sarvendriyavivarjitam"—shining by the qualities of all the senses, yet devoid
+of all the senses (BG 13.14)—and as "jyotisham api taj jyotis"—the light even
+of lights (BG 13.17). A witness that collapsed states would be a physical
+agent, not a witness. The collapse, if collapse there is, belongs to the
+apparatus and the environment, not to the Self.
+
+5.4 No-cloning, no-signaling, and "purnam"
+
+Quantum mechanics forbids cloning an unknown quantum state. It also forbids
+faster-than-light signaling. These constraints matter for the karana model. If
+C is a memory register, it cannot simply copy the full karana state. It can
+store correlations, but not an arbitrary unknown state. If E is a control
+register, it cannot instantaneously control a distant sukshma body without a
+physical channel.
+
+The Isha Upanishad's invocation—"purnam adah purnam idam purnat purnam
+udacyate / purnasya purnam adaya purnam evavashishyate" (Brihadaranyaka 5.1.1;
+Isha invocation)—offers a poetic contrast. The fullness of the whole is not
+diminished by its manifestation. This is not a conservation law, and it is not
+a no-cloning theorem. But it expresses a structural intuition that the paper
+finds instructive: the ground is not depleted by the appearance, and the
+appearance does not add to the ground.
+
+5.5 A possible ansatz
+
+A conservative ansatz is a controlled-phase network:
+
+U = exp(-i Sum_{jk} theta_{jk} Z_j Z_k)
+
+where Z_j and Z_k are Pauli operators on registers j and k. This creates
+entanglement while preserving a known basis. A second layer of single-register
+rotations provides tunability. The network is followed by syndrome extraction
+and correction. This is standard quantum circuit language, not a theory of
+mind. Its purpose is to show what "connection and control" would minimally
+require.
+
+The conclusion of Problem One is that connection, control, and superposition
+are not mysterious in principle, but they are extremely demanding in practice.
+The hypothetical sub-sub-sub atomic particles do not solve the problem; they
+rename it. And the non-particle ground is not a component that could solve it
+from within.
+
+6. PROBLEM TWO: INTERACTION WITH THE NON-PARTICLE — BRAHMAN, ATMAN, CHIT
+
+6.1 Why Brahman is not a particle and not a field
+
+The Kena Upanishad's dialogue is the classical statement of the problem. The
+disciple asks: by whose will does the mind think? By whose command does prana
+move? The teacher answers that Brahman is the ear of the ear, the mind of the
+mind, the speech of speech—not an object among objects, but the power by which
+the instruments operate (Kena 1.1-2, 2.1-4). The Brihadaranyaka's "neti neti"
+denies that Brahman can be captured by any positive characterization. The
+Chandogya's "sad eva somya idam agra asid ekam evadvitiyam" (Chandogya 6.2.1)
+asserts that being alone was in the beginning, one without a second. The
+Mandukya's "ayam atma brahma" (Mandukya 2) identifies the Self with Brahman.
+
+None of these texts describes Brahman as a substance, a field, a vacuum
+fluctuation, or a quantum state. Attempts to do so—whether by identifying
+Brahman with the quantum vacuum, with zero-point energy, or with a universal
+wave function—are category errors. They turn the subject into an object. The
+paper therefore treats Brahman as strictly non-particle: not because it is
+made of something finer, but because it is not an item in the inventory of
+nature at all.
+
+6.2 The measurement problem: observer versus witness
+
+The measurement problem in quantum mechanics is often framed as a problem
+about observers. Von Neumann's chain of measurement ends in a physical
+apparatus; Wigner's friend raises the question of the consciousness of the
+friend; QBism treats quantum probabilities as personal; decoherence theory
+(Zurek) treats the "observer" as any sufficiently macroscopic, decohering
+system. These are not equivalent positions, and the mainstream view does not
+require a conscious observer.
+
+The Vedantic distinction between sakshi and vritti is useful here. A vritti is
+a modification of the mind—a mental state, an observation, a measurement
+outcome. The sakshi is the witness of the vritti, not itself a vritti. The
+mistake of identifying the quantum observer with the Atman is the mistake of
+treating the sakshi as a vritti. The mistake of treating the measurement
+apparatus as the sakshi is the opposite mistake: treating a physical system as
+the witness. Neither identification is warranted. Quantum mechanics needs
+apparatuses and decoherence; it does not need a metaphysical witness. Vedanta
+needs a witness; it does not need a quantum apparatus. The two languages
+should not be conflated.
+
+6.3 Chidabhasa as the only interface
+
+If Brahman cannot be a component of the model, how does the non-particle
+"power" the sariras? The answer is chidabhasa. Consciousness is reflected in
+the antahkarana; the reflection appears as the individual knower; the
+reflection is conditioned by the state of the inner instrument; and the
+conditioning is what can be studied, modeled, and (hypothetically) engineered.
+
+This yields a precise thesis: the karana register, if it existed, would be a
+medium for chidabhasa. It would not contain consciousness. It would condition
+the appearance of consciousness. The "powering" is not a transfer of energy or
+information from Brahman to the register; it is the dependence of the
+appearance on the ground. The Bhagavad Gita's "na tad bhasayate suryo na
+shashanko na pavakah" (BG 15.6)—neither sun nor moon nor fire illumines
+that—states the asymmetry: the light is not lit by anything in the world it
+illumines. The Chhandogya's "tat tvam asi" states the identity: the light is
+not other than the self.
+
+6.4 The hard problem and Advaita's reframing
+
+The hard problem of consciousness, as formulated by Chalmers, asks why
+physical processes are accompanied by experience. Emergentist theories
+struggle to explain why there should be something it is like to be a system.
+Panpsychism (Strawson, Goff) proposes that experience is fundamental and
+distributed. Advaita Vedanta proposes something different again: there is one
+consciousness, not many micro-consciousnesses; the many apparent knowers are
+reflections of the one in different upadhis. The Shvetashvatara Upanishad's
+"eko devah sarva-bhuteshu gudhah sarvavyapi sarvabhutanantarAtma" (Shvetashvatara
+6.11)—one God, hidden in all beings, all-pervading, the inner Self of all—is
+not panpsychism. It is non-dualism.
+
+This paper does not claim that Advaita "solves" the hard problem empirically.
+It claims that Advaita reframes it: the problem is not how to get experience
+out of matter, but how to understand the appearance of matter within
+consciousness. That reframing is philosophically significant, and it bears
+directly on the artificial-man question. If consciousness is not produced by
+the register, then building a better register does not produce a new
+consciousness. It produces a new locus for the appearance of the one
+consciousness. Whether that constitutes a new "person" is a question for
+ethics, not for physics.
+
+6.5 Category errors in both directions
+
+Two category errors must be avoided.
+
+The first is physicalizing Brahman: treating Brahman as a quantum field, a
+vacuum state, a universal wave function, or an energy source that could be
+tapped by an apparatus. This turns the subject into an object and invites
+pseudo-scientific claims.
+
+The second is mystifying qubits: treating quantum superposition or
+entanglement as intrinsically conscious, or as automatically producing
+experience. This turns a physical resource into a metaphysical substance and
+invites a different kind of pseudo-science.
+
+The paper's rule is therefore symmetric: every quantum term must have an
+operational physical definition, and every Vedantic term must have a
+phenomenological or textual definition. Where a term has neither, it is
+metaphor, not science.
+
+6.6 What can and cannot be tested
+
+The effects of chidabhasa can, in principle, be studied: reports of
+experience, attention, self-reference, memory, and behavior. The light itself
+cannot be tested as an object, because it is that by which testing occurs.
+This is not a defect of the experimental design; it is a structural feature of
+the domain. The paper therefore distinguishes:
+
+Testable: the behavior and information processing of the registers; the
+decoherence and error-correction signatures; the transduction properties of the
+sukshma interface; the behavioral correlates of chidabhasa.
+
+Untestable in principle: Brahman as an object of measurement; the Atman as a
+physical quantity; the "powering" as an energy transfer.
+
+A proposal that claims to test the untestable is not science. A proposal that
+acknowledges the boundary can still be scientifically useful.
+
+7. PROBLEM THREE: ASSEMBLY AND ENTANGLEMENT
+
+7.1 You cannot assemble Brahman; you assemble upadhis
+
+The first and most important point of this section is negative. Brahman is
+not assembled, because Brahman is not a component. The Isha Upanishad's
+"ishavasyam idam sarvam yat kinca jagatyam jagat" (Isha 1)—all this, whatever
+moves in the moving world, is pervaded by the Lord—states that the ground is
+already present everywhere. There is no place from which it is absent and to
+which it must be brought. What can be assembled is a new upadhi: a new
+arrangement of sthula, sukshma, and karana conditions through which the
+already-present light might appear in a new way.
+
+7.2 Ghata-akasha and entanglement: one space, many pots
+
+The classical Advaitic analogy is ghata-akasha: the space in a pot and the
+space in a room and the infinite space are not different spaces. The pot does
+not create space; it delimits it. When the pot breaks, the space is not
+destroyed; it was never contained. This analogy is often used for the relation
+of the individual self to Brahman.
+
+It also illuminates the entanglement problem. Entanglement is a correlation
+between systems that is not reducible to local properties. In the pot analogy,
+the "correlation" between the space in the pot and the space outside is not a
+signal or a force; it is an identity of substratum. The analogy is imperfect:
+quantum entanglement is a physical correlation with measurable consequences,
+while the pot's space is a metaphysical identity. But the analogy clarifies
+what the paper is and is not claiming. The paper is not claiming that Brahman
+is entangled with the registers. It is claiming that the registers, like pots,
+are delimitations within a ground that is not itself a register.
+
+7.3 Quantum error correction and "na lipyate"
+
+The Bhagavad Gita describes the Self as "sharira-stho 'pi kaunteya na karoti
+na lipyate" (BG 13.32)—though dwelling in the body, it neither acts nor is
+tainted. This is a striking analogue for the logical qubit in quantum error
+correction. A logical qubit is encoded in many physical qubits; it is
+protected from physical errors by redundancy and syndrome extraction; and its
+logical state is, in a precise sense, not tainted by the physical errors that
+occur in the underlying components, provided the error rate is below threshold.
+The analogy is not identity: the logical qubit is still a physical
+information-bearing subsystem, while the Self is not a subsystem at all. But
+the analogy is instructive: protection of a logical state is possible without
+the logical state being a physical component in the naive sense.
+
+7.4 Where to assemble
+
+The assembly site would need to satisfy contradictory requirements: isolation
+from the environment to preserve coherence; coupling to the environment to
+receive control and produce behavior; scalability to many registers;
+addressability of individual components; error correction at a rate faster
+than decoherence. Candidate locations in a speculative model include:
+(a) a cryogenic, shielded micro-environment;
+(b) a decoherence-free subspace encoded in symmetric states;
+(c) a topological protected system with non-Abelian anyons;
+(d) a molecular self-assembly system with error correction;
+(e) a hybrid quantum-classical architecture with a protected core and a
+classical periphery.
+
+None of these is currently capable of supporting a human-scale karana
+register. The paper presents them as conceptual options, not as feasible
+engineering.
+
+7.5 How to assemble
+
+Two broad strategies are possible. Bottom-up assembly starts with microscopic
+components and lets them self-assemble into a protected network. Top-down
+assembly starts with a designed architecture and places components
+individually. A hybrid strategy is more plausible: use self-assembly for the
+bulk structure and top-down control for the logical registers.
+
+The Mundaka Upanishad's image of the spider and the web—"yathorna-nabhih
+srijate grhnate ca" (Mundaka 1.1.7)—is sometimes cited as a model of
+creation from the imperishable. It is a poetic image, not a fabrication
+protocol. The paper mentions it to mark the difference: the Upanishadic image
+describes a metaphysical dependence, not a manufacturing process.
+
+7.6 Thresholds and scalability
+
+Quantum error correction has a threshold theorem: if the physical error rate is
+below a certain value, arbitrarily long quantum computations can be protected
+by increasing the code size. But the threshold depends on the architecture and
+noise model. A biological-scale karana register would require millions or more
+physical components, each with low error and high connectivity. This is far
+beyond current technology.
+
+7.7 Turiya and the "fourth register" that is not a register
+
+The Mandukya's Turiya is the fourth, but not a fourth item. It is the ground
+of the three states. In the model, there is a temptation to add a "Turiya
+register" to H_K as a fifth component—a "consciousness qubit." The paper
+rejects this move. Turiya is not a register. It is the adhishthana that makes
+the registers intelligible. The model has four registers and one ground; the
+ground is not in the Hilbert space. This is the central structural claim of
+the revised paper.
+
+8. THE KARANA-SARIRA ASSEMBLY THOUGHT EXPERIMENT (KSA-TE), REVISED
+
+The KSA-TE is a theoretical experiment. It is not a proposal for an actual
+laboratory procedure. It is designed to make the assumptions explicit and to
+identify where the model fails.
+
+Phase 0 — Acknowledge the adhishthana
+State explicitly that the experiment constructs upadhis, not consciousness.
+Record the metaphysical boundary: Brahman is not a component, not a target,
+not a measurable outcome. This phase is not ceremonial; it prevents category
+errors in the interpretation of later phases.
+
+Phase 1 — Prepare four protected registers
+Prepare M, I, E, and C in a decoherence-free subspace or a topological
+protected subspace. Each register is initialized in a known state. The
+registers are physically separated but coupled through controlled interactions.
+
+Phase 2 — Entangle the karana registers
+Apply controlled entangling gates between M and I, M and C, I and E, and E and
+C. The goal is a four-register entangled state with tunable correlation
+structure. The state should be stable under repeated error correction.
+
+Phase 3 — Interface to the sukshma register
+Couple the karana register to a mesoscopic sukshma register through a quantum
+transducer. The transducer must map quantum correlations into semi-classical
+control patterns without fully measuring the karana state. This is the most
+speculative phase.
+
+Phase 4 — Stabilize with quantum error correction
+Use a quantum error-correcting code to protect the karana state. Syndrome
+measurements are performed on ancilla systems, not on the logical registers
+themselves. The correction cycle must be faster than decoherence.
+
+Phase 5 — Classical readout to the sthula body
+The sukshma interface converts stabilized control patterns into classical
+commands for sensors and actuators. The sthula body moves, senses, and acts.
+Behavior is observed and compared with the target specification.
+
+Phase 6 — Chidabhasa assays
+Test the conditions under which the system reports, attends, remembers, and
+self-references. These are assays of the reflection, not of the light. The
+target is the behavioral and informational profile of chidabhasa in the
+antahkarana, not the detection of Brahman.
+
+Phase 7 — Falsification tests and the Turiya clause
+The experiment is judged not by whether it "looks human" but by whether it
+produces specific, repeatable signatures predicted by the model. Examples:
+(a) entanglement witnesses between karana registers; (b) decoherence scaling
+with environmental coupling; (c) error-correction thresholds; (d) behavioral
+changes when the entangled state is deliberately perturbed; (e) absence of
+the predicted signatures in control systems without entanglement. The Turiya
+clause states that no measurement can detect Brahman as an object, and that
+any claim to have done so is a category error.
+
+Failure modes:
+F1. Decoherence destroys the karana state before control is possible.
+F2. The sukshma interface measures the karana state and collapses it.
+F3. The system behaves classically even though it contains quantum components.
+F4. The model produces no unique prediction, making it unfalsifiable.
+F5. The "non-particle" dimension is either ignored (producing a behaviorally
+empty system) or physicalized (producing pseudo-science).
+
+9. FALSIFIABILITY AND THE LIMITS OF EMPIRICAL TEST
+
+A useful version of the proposal must predict something. Possible predictions:
+
+P1. The karana register will show entanglement witnesses that cannot be
+explained by classical correlations.
+P2. Behavioral performance will degrade in a predictable way when the
+protected subspace is perturbed.
+P3. The sukshma interface will show a quantum-classical transition at a
+specific coupling strength.
+P4. Error-correction thresholds will be observable in the assembly process.
+P5. A classical control system with the same behavioral capacity but no
+entanglement will fail specific tests that the quantum model passes.
+
+The Turiya clause adds a sixth, negative prediction:
+
+P6. No experiment will detect Brahman as a physical object, because Brahman is
+not an object in the domain of measurement. Any positive claim to have
+detected Brahman physically is false by construction.
+
+P6 is not a scientific prediction in the usual sense; it is a meta-scientific
+boundary condition. The paper includes it because an honest model must state
+what it cannot test.
+
+10. ETHICAL, PHILOSOPHICAL, AND LEGAL CONSIDERATIONS
+
+Any hypothetical creation of an artificial man raises serious ethical issues.
+Would the system be a tool, a patient, a person, or a legal entity? Would it
+have interests? Could it suffer? Who would be responsible for its actions?
+
+Vedanta contributes two ethical resources. The first is ahimsa and the
+recognition of the Self in all beings: "sarvabhutastham atmanam sarvani ca
+atmani" (BG 6.29)—seeing the Self in all beings and all beings in the Self.
+The second is ishavasyam: "ishavasyam idam sarvam"—all this is pervaded by
+the Lord (Isha 1). This is not merely a metaphysical statement; it is an
+ethical limit on appropriation. If all this is pervaded by the Lord, then no
+created being is mere raw material. The Isha Upanishad's "tena tyaktena
+bhunjitha"—enjoy by renunciation (Isha 1)—is a warning against treating the
+world, including any artificial being, as pure resource.
+
+The Bhagavad Gita's "yad yad acharati shreshthah tat tad evetaro janah"
+(BG 3.21)—whatever a superior person does, others follow—places responsibility
+on the creators. "Sarve bhavantu sukhinah" (common prayer)—may all beings be
+happy—sets the normative horizon.
+
+The paper recommends a precautionary stance: if a system were ever built that
+showed credible signs of self-awareness, suffering, or autonomy, it should be
+treated as a moral patient until proven otherwise. The quantum model does not
+settle this question. It only makes it more urgent.
+
+11. LIMITATIONS AND CONCLUSION
+
+The limitations of this paper are severe. The hypothetical sub-sub-sub atomic
+particles are not defined. The quantum model is a toy model. The sukshma
+interface is not physically specified. The ethical and legal analysis is
+preliminary. The paper is not a validated theory and should not be cited as
+evidence that an artificial man can be created.
+
+Nevertheless, the thought experiment has value. It clarifies four things.
+
+First, the problem of connection and control is a quantum engineering problem:
+it requires tunable interactions, protected subspaces, and error correction.
+Calling M, I, E, and C "particles" does not solve it.
+
+Second, the problem of the non-particle is an interface problem. Brahman,
+Atman, and chit are not components of a quantum register. They are not
+observables. The only interface is chidabhasa: consciousness reflected in the
+antahkarana. This reflection is conditionable and measurable in its effects;
+the light itself is not.
+
+Third, the problem of assembly and entanglement is a scalability problem—and
+also a metaphysical boundary. You cannot assemble Brahman. You can assemble a
+new upadhi, a new lamp, a new locus for the appearance of the light.
+
+Fourth, the proposal "creating an artificial man by extended application of
+quantum mechanics" is not currently a scientific theory. It is a heuristic
+ontology that helps identify the boundaries between quantum information,
+mesoscopic organization, classical embodiment, and the non-reductive domain of
+consciousness. Its proper use is to generate precise questions, falsifiable
+predictions, and ethical reflection—not to claim that the artificial man has
+been created.
+
+The final image is the lamp and the light. The lamp can be built, tuned,
+protected, and lit. The light is not a part of the lamp. It is that by which
+the lamp is seen. The Isha Upanishad's invocation closes the circle: "purnam
+adah purnam idam"—that is full, this is full. The fullness of the ground is
+not diminished by the construction of the lamp; the fullness of the lamp is
+not increased by the presence of the light. The artificial man, if ever built,
+would be a new lamp in an old light. The three problems—connection, the
+non-particle, and assembly—are the problems of building the lamp without
+confusing it with the light.
+
+REFERENCES AND ILLUSTRATIVE READING
+
+Vedantic sources:
+1. Mandukya Upanishad, with Shankara's Mandukya Upanishad and Karika
+   commentary. (Four states; Turiya; "ayam atma brahma.")
+2. Taittiriya Upanishad. (Pancha kosha; "satyam jnanam anantam brahma.")
+3. Kena Upanishad. ("Ear of the ear, mind of the mind.")
+4. Brihadaranyaka Upanishad. ("Neti neti"; "aham brahmasmi"; "vijnanam anandam
+   brahma"; "purnam adah purnam idam"; Yajnavalkya-Katyayani dialogue.)
+5. Chandogya Upanishad. ("Sad eva somya idam agra asid"; "tat tvam asi";
+   "sarvam khalv idam brahma.")
+6. Isha Upanishad. ("Ishavasyam idam sarvam"; "purnam adah purnam idam";
+   "tena tyaktena bhunjitha.")
+7. Katha Upanishad. (Self and body; "eko devah" themes.)
+8. Shvetashvatara Upanishad 6.11. ("Eko devah sarva-bhuteshu gudhah.")
+9. Mundaka Upanishad 1.1.7. (Spider and web image.)
+10. Aitareya Upanishad 3.3. ("Prajnanam brahma.")
+11. Bhagavad Gita. (BG 3.21; 6.29; 9.7-10; 13.14; 13.17; 13.32; 15.6;
+    15.14-15; 18.61.)
+12. Brahmasutra. (BS 1.1.1 "athato brahma jijnasa"; 1.1.2 "janmady asya
+    yatah"; 1.1.4 "tat tu samanvayat.")
+13. Shankara, Vivekachudamani. (Sharira-traya-viveka; pancha-kosha-viveka;
+    chidabhasa discussion; verse numbering varies by edition.)
+14. Vidyaranya, Panchadashi. (Chidabhasa; pancha-kosha; maha-vakya;
+    tattva-viveka chapters.)
+
+Quantum mechanics and philosophy of mind:
+15. Nielsen, M. A., and Chuang, I. L. Quantum Computation and Quantum
+    Information. Cambridge University Press.
+16. Zurek, W. H. Decoherence, einselection, and the quantum origins of the
+    classical. Reviews of Modern Physics.
+17. Bell, J. S. On the Einstein Podolsky Rosen paradox. Physics.
+18. Schrodinger, E. Discussion of probability relations between separated
+    systems. Mathematical Proceedings of the Cambridge Philosophical Society.
+19. Kitaev, A. Y. Fault-tolerant quantum computation by anyons. Annals of
+    Physics.
+20. Preskill, J. Quantum computing in the NISQ era and beyond. Quantum.
+21. Tegmark, M. Importance of quantum decoherence in brain processes.
+    Physical Review E.
+22. Chalmers, D. J. The Conscious Mind. Oxford University Press.
+23. Nagel, T. What is it like to be a bat? Philosophical Review.
+24. Goff, P. Consciousness and Fundamental Reality. Oxford University Press.
+25. Strawson, G. Real materialism. In Chalmers (ed.), Philosophy of Mind:
+    Classical and Contemporary Readings.
+26. Varela, F. J., Thompson, E., and Rosch, E. The Embodied Mind. MIT Press.
+27. Wheeler, J. A. Information, physics, quantum: the search for links.
+28. Fuchs, C. A. QBism, the perimeter of quantum Bayesianism.
+29. Penrose, R., and Hameroff, S. Consciousness in the universe: a review of
+    the Orch OR theory. Physics of Life Reviews.
+30. Wallace, D. The Emergent Multiverse. Oxford University Press.
+31. Quantum error correction review articles and threshold theorem literature.
+32. Literature on decoherence-free subspaces and topological protection.
+33. Literature on embodied cognition, enactivism, and the explanatory gap.
+
+END OF DOCUMENT
